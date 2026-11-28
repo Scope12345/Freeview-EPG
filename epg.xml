@@ -1891,8 +1891,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="4seven.uk" start="20261202150000 +0000" stop="20261202160000 +0000">
     <title lang="en">Kirstie and Phil's Love It or...</title>
@@ -20385,17 +20385,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9fd22a61-13e0-4ea0-821d-b28820247ea5/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261128110000 +0000" stop="20261128113000 +0000">
+  <programme channel="BBCNews.uk" start="20261128110000 +0000" stop="20261128120000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/751aa164-af52-4505-8b97-c97ac2cdf90c/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261128113000 +0000" stop="20261128120000 +0000">
-    <title lang="en">The Firing Line</title>
-    <desc lang="en">The Firing Line follows journalists risking their lives to report on the world's most dangerous stories. John Simpson celebrates the winners of the Rory Peck Awards.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8f669677-e7df-4d10-8f13-e73c499b3c46/cover"/>
-    <episode-num system="xmltv_ns">2025.1.0</episode-num>
-    <episode-num system="onscreen">S2026E2</episode-num>
   </programme>
   <programme channel="BBCNews.uk" start="20261128120000 +0000" stop="20261128123000 +0000">
     <title lang="en">BBC News</title>
@@ -20407,15 +20400,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cd8327a8-c8e2-49a2-8e31-d5b2e746a184/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261128130000 +0000" stop="20261128133000 +0000">
+  <programme channel="BBCNews.uk" start="20261128130000 +0000" stop="20261128140000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b71613b2-6090-4eb1-8fa3-a05918f0cc96/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261128133000 +0000" stop="20261128140000 +0000">
-    <title lang="en">AI Decoded</title>
-    <desc lang="en">Examination of the rise of AI-powered warfare. Are governments moving too quickly to deploy AI in life-and-death decisions? Can international law keep pace with technology?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/afb232ae-156a-4c0b-882d-d5b276a9c8c5/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261128140000 +0000" stop="20261128143000 +0000">
     <title lang="en">BBC News</title>
@@ -20486,7 +20474,7 @@
   </programme>
   <programme channel="BBCNews.uk" start="20261128203000 +0000" stop="20261128210000 +0000">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
+    <desc lang="en">Pensions and benefits services are still down after 'cyber incident' at Department for Work and Pensions.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1343c9bc-67b6-4baa-9b42-0bc82337d31a/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261128210000 +0000" stop="20261128220000 +0000">
@@ -39491,7 +39479,7 @@
     <desc lang="en">Jaguar brings you the most exciting new dance from BBC Introducing.</desc>
   </programme>
   <programme channel="BBCR1.uk" start="20261203230000 +0000" stop="20261204010000 +0000">
-    <title lang="en">The Residency on Radio 1 Dance</title>
+    <title lang="en">The Residency on Radio 1 Dance - Kepler</title>
     <desc lang="en">The biggest names in dance music from the underground to the arena.</desc>
   </programme>
   <programme channel="BBCR1.uk" start="20261204010000 +0000" stop="20261204020000 +0000">
@@ -41368,7 +41356,7 @@
   </programme>
   <programme channel="BBCR4EX.uk" start="20261201094500 +0000" stop="20261201100000 +0000">
     <title lang="en">Daily Service</title>
-    <desc lang="en">A space for spiritual reflection with a Bible reading, prayer and a range of Christian music with the Archbishop of Canterbury, led by Rev Claire Dowding.</desc>
+    <desc lang="en">A Service for Advent from the Chapel of Lambeth Palace, London, with a reflection from the Archbishop of Canterbury, Sarah Mullally.</desc>
   </programme>
   <programme channel="BBCR4EX.uk" start="20261201100000 +0000" stop="20261201104500 +0000">
     <title lang="en">The Mystery of Agatha Christie</title>
@@ -41992,7 +41980,7 @@
   </programme>
   <programme channel="BBCR4EX.uk" start="20261204094500 +0000" stop="20261204100000 +0000">
     <title lang="en">Daily Service</title>
-    <desc lang="en">Exploring the advent traditions of the Isle of Man, led by Judith Ley.</desc>
+    <desc lang="en">Exploring the Advent traditions of the Isle of Man, led by Judith Ley.</desc>
   </programme>
   <programme channel="BBCR4EX.uk" start="20261204100000 +0000" stop="20261204103000 +0000">
     <title lang="en">Soul Music</title>
@@ -42236,7 +42224,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261128180000 +0000" stop="20261128181500 +0000">
     <title lang="en">Six O'Clock News</title>
-    <desc lang="en">National and international news from BBC Radio 4.</desc>
+    <desc lang="en">Some websites for the Department for Work and Pensions are still offline.</desc>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261128181500 +0000" stop="20261128190000 +0000">
     <title lang="en">Loose Ends</title>
@@ -42324,7 +42312,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261129071000 +0000" stop="20261129075600 +0000">
     <title lang="en">Sunday</title>
-    <desc lang="en">A look at the ethical and religious issues of the week.</desc>
+    <desc lang="en">Is supporting the political party Restore Britain compatible with being a priest in the Church of England?</desc>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261129075600 +0000" stop="20261129080000 +0000">
     <title lang="en">The Radio 4 Appeal</title>
@@ -43340,7 +43328,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261128180000 +0000" stop="20261128181500 +0000">
     <title lang="en">Six O'Clock News</title>
-    <desc lang="en">National and international news from BBC Radio 4.</desc>
+    <desc lang="en">Some websites for the Department for Work and Pensions are still offline.</desc>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261128181500 +0000" stop="20261128190000 +0000">
     <title lang="en">Loose Ends</title>
@@ -43428,7 +43416,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261129071000 +0000" stop="20261129075600 +0000">
     <title lang="en">Sunday</title>
-    <desc lang="en">A look at the ethical and religious issues of the week.</desc>
+    <desc lang="en">Is supporting the political party Restore Britain compatible with being a priest in the Church of England?</desc>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261129075600 +0000" stop="20261129080000 +0000">
     <title lang="en">The Radio 4 Appeal</title>
@@ -45272,7 +45260,7 @@
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20261129100000 +0000" stop="20261129110000 +0000">
     <title lang="en">Asian Network Certified...</title>
-    <desc lang="en">...Throwbacks with SMASHBengali. SMASHBengali brings Asian Network Certified Throwbacks for 60 minutes where Smash rewinds to the biggest anthems from the good times.</desc>
+    <desc lang="en">...Throwbacks with SMASHBengali. SMASHBengali brings Asian Network Certified Throwbacks with Imran Khan, LL Cool J and K.K.</desc>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20261129110000 +0000" stop="20261129120000 +0000">
     <title lang="en">Asian Network Bollywood with Gagan Grewal</title>
@@ -45371,8 +45359,8 @@
     <desc lang="en">Vallisa gets you moving out of work mode and ready for the evening - whether you're cooking, getting ready to hit the gym or just chilling at home!</desc>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20261130200000 +0000" stop="20261130220000 +0000">
-    <title lang="en">Asian Network's New Music Show with DJ Limelight</title>
-    <desc lang="en">The best new Asian music from the UK and around the world with MR.O sitting in, including the Coldest Record. Contains strong language.</desc>
+    <title lang="en">Asian Network's New Music Show with MR</title>
+    <desc lang="en">O. The best new Asian music from the UK and around the world with MR.O sitting in, including the Coldest Record. Contains strong language.</desc>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20261130220000 +0000" stop="20261130230000 +0000">
     <title lang="en">Asian Network Motivation with Aina</title>
@@ -46028,7 +46016,7 @@
   </programme>
   <programme channel="BBCRUlster.uk" start="20261128110300 +0000" stop="20261128130000 +0000">
     <title lang="en">Saturday with John Toal</title>
-    <desc lang="en">John Toal with tales of family and community life, plus great recipes, craic and music.</desc>
+    <desc lang="en">Paula makes orecchiette pasta with sausage and cavolo nero.</desc>
   </programme>
   <programme channel="BBCRUlster.uk" start="20261128130000 +0000" stop="20261128130500 +0000">
     <title lang="en">BBC News NI update</title>
@@ -47281,7 +47269,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261202180000 +0000" stop="20261202190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdrk1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry8pp.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261202190000 +0000" stop="20261202220000 +0000">
     <title lang="en">Dan Pascoe</title>
@@ -48971,7 +48959,7 @@
   </programme>
   <programme channel="BBCRadioFoyle.uk" start="20261128110300 +0000" stop="20261128130000 +0000">
     <title lang="en">Saturday with John Toal</title>
-    <desc lang="en">John Toal with tales of family and community life, plus great recipes, craic and music.</desc>
+    <desc lang="en">Paula makes orecchiette pasta with sausage and cavolo nero.</desc>
   </programme>
   <programme channel="BBCRadioFoyle.uk" start="20261128130000 +0000" stop="20261128130500 +0000">
     <title lang="en">BBC News NI update</title>
@@ -50008,7 +49996,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261128170000 +0000" stop="20261128180000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdrk1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry8pp.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261128180000 +0000" stop="20261128200000 +0000">
     <title lang="en">Upload</title>
@@ -50115,7 +50103,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261202180000 +0000" stop="20261202190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdrk1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry8pp.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261202190000 +0000" stop="20261202220000 +0000">
     <title lang="en">Dan Pascoe</title>
@@ -54743,13 +54731,6 @@
     <title lang="en">Jo Good</title>
     <desc lang="en">Music and chat</desc>
   </programme>
-  <programme channel="BBCRedButton1.uk" start="20261127180000 +0000" stop="20261128000000 +0000">
-    <title lang="en">Autumnwatch: Autumn Calm</title>
-    <desc lang="en">Enjoy the very best of the season in a natural escape that lets nature do the talking.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/73ebd0d5-6b9a-4410-a00d-f5eb2d622c70/cover"/>
-    <episode-num system="xmltv_ns">2021.1.0</episode-num>
-    <episode-num system="onscreen">S2022E2</episode-num>
-  </programme>
   <programme channel="BBCRedButton1.uk" start="20261128000000 +0000" stop="20261128050000 +0000">
     <title lang="en">Autumnwatch: Autumn Calm</title>
     <desc lang="en">Enjoy the very best of the season in a natural escape that lets nature do the talking.</desc>
@@ -58916,7 +58897,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128070600 +0000" stop="20261128080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Voters encouraged to reflect on the issues  before Sunday's election.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128080000 +0000" stop="20261128080600 +0000">
     <title lang="en">BBC News</title>
@@ -58924,7 +58905,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128080600 +0000" stop="20261128090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Three Russian Kh-101  missiles landed in Poland on Friday.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128090000 +0000" stop="20261128090600 +0000">
     <title lang="en">BBC News</title>
@@ -58980,7 +58961,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128130600 +0000" stop="20261128140000 +0000">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">Immigration and housing are the top priorities in the Spanish election.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261128140000 +0000" stop="20261128140600 +0000">
     <title lang="en">BBC News</title>
@@ -60910,10 +60891,6 @@
     <title lang="en">Heart and Soul</title>
     <desc lang="en">How a young Jewish woman from Los Angeles found an entirely new life on the banks of the River Ganges in India .</desc>
   </programme>
-  <programme channel="BFBSRadio.uk" start="20261127190000 +0000" stop="20261127230000 +0000">
-    <title lang="en">BFBS Beats</title>
-    <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
-  </programme>
   <programme channel="BFBSRadio.uk" start="20261127230000 +0000" stop="20261128000000 +0000">
     <title lang="en">BFBS Beats</title>
     <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
@@ -61165,10 +61142,6 @@
   <programme channel="BFBSRadio.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
     <title lang="en">BFBS Beats</title>
     <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
-  </programme>
-  <programme channel="BestDirect.uk" start="20261127180000 +0000" stop="20261128000000 +0000">
-    <title lang="en">Best Direct Evening Offers</title>
-    <desc lang="en">From fitness equipment to household gadgets, Best Direct has something for everyone at amazing prices! Call 0871 222 2007 (calls cost 10p per minute from BT landlines) or visit www.bestdirect.co.uk</desc>
   </programme>
   <programme channel="BestDirect.uk" start="20261128000000 +0000" stop="20261128050000 +0000">
     <title lang="en">Best Direct Night-Time Offers</title>
@@ -66219,9 +66192,7 @@
   <programme channel="CBeebies.uk" start="20261128100000 +0000" stop="20261128100500 +0000">
     <title lang="en">Hey Duggee: Top of the Pups</title>
     <desc lang="en">Jingle Bells. Isn't it time for... Jingle Bells! We've got a festive Hey Duggee tune for you and your little Squirrels to sing and dance along to.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2cbc0732-2133-436b-a023-78791c7537b8/cover"/>
-    <episode-num system="xmltv_ns">3.5.0</episode-num>
-    <episode-num system="onscreen">S4E6</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/eb66604c-cf86-4765-88e0-60615847f97b/cover"/>
   </programme>
   <programme channel="CBeebies.uk" start="20261128100500 +0000" stop="20261128102500 +0000">
     <title lang="en">Octonauts: A Very Vegimals Christmas</title>
@@ -70354,95 +70325,60 @@
     <desc lang="en">More than five million passengers travel in buses daily. This mundane activity takes front seat as Our Lives According To Buses tells the stories of twelve individuals and their families.</desc>
     <icon src="http://img.freeviewplay.net/e4e84fd82d882752e081424419d8be6f4?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204000002 +0000" stop="20261204020000 +0000">
-    <title lang="en">Asia Tonight 2026/2027 - Thu 03/12/2026</title>
+  <programme channel="CNAInternational.sg" start="20261204000000 +0000" stop="20261204020000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e79c27e03f11edec274ee5088a1d2feaa?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204020000 +0000" stop="20261204030000 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204030000 +0000" stop="20261204040001 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204040001 +0000" stop="20261204050002 +0000">
-    <title lang="en">East Asia Tonight 2026/2027 - Thu 03/12/</title>
+  <programme channel="CNAInternational.sg" start="20261204020000 +0000" stop="20261204040000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece3460bbce08e975be3d012c766c7eaf?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204050002 +0000" stop="20261204060002 +0000">
-    <title lang="en">Our Lives According To Buses</title>
-    <desc lang="en">More than five million passengers travel in buses daily. This mundane activity takes front seat as Our Lives According To Buses tells the stories of twelve individuals and their families.</desc>
-    <icon src="http://img.freeviewplay.net/e4e84fd82d882752e081424419d8be6f4?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204060002 +0000" stop="20261204080001 +0000">
-    <title lang="en">Asia Tonight 2026/2027 - Thu 03/12/2026</title>
+  <programme channel="CNAInternational.sg" start="20261204040000 +0000" stop="20261204060000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e79c27e03f11edec274ee5088a1d2feaa?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204080001 +0000" stop="20261204090001 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204090001 +0000" stop="20261204100000 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204100000 +0000" stop="20261204110001 +0000">
-    <title lang="en">East Asia Tonight 2026/2027 - Thu 03/12/</title>
+  <programme channel="CNAInternational.sg" start="20261204060000 +0000" stop="20261204080000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece3460bbce08e975be3d012c766c7eaf?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204110001 +0000" stop="20261204120002 +0000">
-    <title lang="en">Our Lives According To Buses</title>
-    <desc lang="en">More than five million passengers travel in buses daily. This mundane activity takes front seat as Our Lives According To Buses tells the stories of twelve individuals and their families.</desc>
-    <icon src="http://img.freeviewplay.net/e4e84fd82d882752e081424419d8be6f4?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204120002 +0000" stop="20261204140000 +0000">
-    <title lang="en">Asia Tonight 2026/2027 - Thu 03/12/2026</title>
+  <programme channel="CNAInternational.sg" start="20261204080000 +0000" stop="20261204100000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e79c27e03f11edec274ee5088a1d2feaa?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204140000 +0000" stop="20261204150000 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204150000 +0000" stop="20261204160001 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204160001 +0000" stop="20261204170002 +0000">
-    <title lang="en">East Asia Tonight 2026/2027 - Thu 03/12/</title>
+  <programme channel="CNAInternational.sg" start="20261204100000 +0000" stop="20261204120000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece3460bbce08e975be3d012c766c7eaf?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204170002 +0000" stop="20261204180002 +0000">
-    <title lang="en">Our Lives According To Buses</title>
-    <desc lang="en">More than five million passengers travel in buses daily. This mundane activity takes front seat as Our Lives According To Buses tells the stories of twelve individuals and their families.</desc>
-    <icon src="http://img.freeviewplay.net/e4e84fd82d882752e081424419d8be6f4?w=800"/>
-  </programme>
-  <programme channel="CNAInternational.sg" start="20261204180002 +0000" stop="20261204200001 +0000">
-    <title lang="en">Asia Tonight 2026/2027 - Thu 03/12/2026</title>
+  <programme channel="CNAInternational.sg" start="20261204120000 +0000" stop="20261204140000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e79c27e03f11edec274ee5088a1d2feaa?w=800"/>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204200001 +0000" stop="20261204210001 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261204140000 +0000" stop="20261204160000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261204210001 +0000" stop="20261204220000 +0000">
-    <title lang="en">The Big Boss</title>
-    <desc lang="en">How one man ran a global empire from Southeast Asia, wreaking death and destruction. Watch the rise and fall of the most prolific criminal kingpin of the 21st century.</desc>
-    <icon src="http://img.freeviewplay.net/e68cf793d161ebf5b927aab0130e3863f?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261204160000 +0000" stop="20261204180000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261204180000 +0000" stop="20261204200000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261204200000 +0000" stop="20261204220000 +0000">
+    <title lang="en">Understand Asia with news, current affai</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261204220000 +0000" stop="20261205000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
@@ -77361,8 +77297,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4London.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -78909,8 +78845,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Midlands.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -80457,8 +80393,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4North.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -82013,8 +81949,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Plus1London.uk" start="20261201200000 +0000" stop="20261201205500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -83564,8 +83500,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Plus1North.uk" start="20261201200000 +0000" stop="20261201205500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -85115,8 +85051,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Plus1ROI.uk" start="20261201200000 +0000" stop="20261201205500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -86666,8 +86602,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Plus1Scotland.uk" start="20261201200000 +0000" stop="20261201205500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -88217,8 +88153,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Plus1South.uk" start="20261201200000 +0000" stop="20261201205500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -89760,8 +89696,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4ROI.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -91308,8 +91244,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Scotland.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -92856,8 +92792,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4South.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -94404,8 +94340,8 @@
     <title lang="en">A Place in the Sun</title>
     <desc lang="en">Karen and David look for a perfect place in Paphos for £360k. Will a stunning stone villa that has David moving in immediately or a place with splendid sea views and a swanky pool deliver?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d6e1a1be-0160-43d6-a4eb-c4e49e214e37/cover"/>
-    <episode-num system="xmltv_ns">2025.105.0</episode-num>
-    <episode-num system="onscreen">S2026E106</episode-num>
+    <episode-num system="xmltv_ns">2025.6.0</episode-num>
+    <episode-num system="onscreen">S2026E7</episode-num>
   </programme>
   <programme channel="Channel4Ulster.uk" start="20261201190000 +0000" stop="20261201195500 +0000">
     <title lang="en">Channel 4 News</title>
@@ -127571,6 +127507,8 @@
   </programme>
   <programme channel="GreatChristmas.uk" start="20261204175000 +0000" stop="20261204184500 +0000">
     <title lang="en">Dashing Home for Christmas</title>
+    <desc lang="en">Seasonal romantic comedy starring Paniz Zade and Adrian Spencer. After a series of travel mishaps, two strangers team up in a desperate effort to make it back to Seattle for the holidays.</desc>
+    <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/56d84fd7-fdd0-514d-8eb1-9fe9dc6ead8e.jpg"/>
     <category lang="en">Movie</category>
   </programme>
   <programme channel="GreatChristmas.uk" start="20261204184500 +0000" stop="20261204185000 +0000">
@@ -134578,10 +134516,6 @@
     <title lang="en">Non Stop 80s In The Evening</title>
     <desc lang="en">A whole load of huge 80s classics back to back, what a great way to end your day!</desc>
   </programme>
-  <programme channel="Heart90s.uk" start="20261127190000 +0000" stop="20261128000000 +0000">
-    <title lang="en">Non-Stop 90s</title>
-    <desc lang="en">Sounding as good as they did in the 90s with all your favourite hits from the decade that brought us Britney, Christina Aguilera, Take That and Destiny's Child.</desc>
-  </programme>
   <programme channel="Heart90s.uk" start="20261128000000 +0000" stop="20261128040000 +0000">
     <title lang="en">Non-Stop 90s</title>
     <desc lang="en">90s Feel Good... 24/7! Love Britney, Backstreet Boys and other pop icons? You're in the right place!</desc>
@@ -134749,10 +134683,6 @@
   <programme channel="Heart90s.uk" start="20261204190000 +0000" stop="20261205000000 +0000">
     <title lang="en">Non-Stop 90s</title>
     <desc lang="en">Sounding as good as they did in the 90s with all your favourite hits from the decade that brought us Britney, Christina Aguilera, Take That and Destiny's Child.</desc>
-  </programme>
-  <programme channel="HeartDance.uk" start="20261127190000 +0000" stop="20261127230000 +0000">
-    <title lang="en">Club Classics</title>
-    <desc lang="en">Join Toby for four hours of the biggest Club Classics NON-STOP!</desc>
   </programme>
   <programme channel="HeartDance.uk" start="20261127230000 +0000" stop="20261128010000 +0000">
     <title lang="en">Heart Dance</title>
@@ -135009,10 +134939,6 @@
   <programme channel="HeartDance.uk" start="20261204230000 +0000" stop="20261205010000 +0000">
     <title lang="en">Heart Dance</title>
     <desc lang="en">This is Heart Dance playing the best non-stop Club Classics.</desc>
-  </programme>
-  <programme channel="HeartRadio.uk" start="20261127190000 +0000" stop="20261127230000 +0000">
-    <title lang="en">Club Classics</title>
-    <desc lang="en">Join Toby for four hours of the biggest Club Classics NON-STOP!</desc>
   </programme>
   <programme channel="HeartRadio.uk" start="20261127230000 +0000" stop="20261128010000 +0000">
     <title lang="en">Rezzy Ghadjar</title>
@@ -162729,11 +162655,6 @@
     <episode-num system="xmltv_ns">2.18.0</episode-num>
     <episode-num system="onscreen">S3E19</episode-num>
   </programme>
-  <programme channel="ITV3.uk" start="20261127190000 +0000" stop="20261127231500 +0000">
-    <title lang="en">Darts: Players Championship</title>
-    <desc lang="en">Coverage of the Players Championship darts tournament.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f25ba7c1-dde2-4f3b-b82c-e66bf8e8ed0c/cover"/>
-  </programme>
   <programme channel="ITV3.uk" start="20261127231500 +0000" stop="20261128001000 +0000">
     <title lang="en">Agatha Christie's Poirot</title>
     <desc lang="en">The Adventure of the Egyptian Tomb: Poirot investigates the death of an archaeologist who drops dead minutes after the opening of an ancient Egyptian tomb.</desc>
@@ -167661,268 +167582,268 @@
     <desc lang="en">Final hour of After Dark - best late-night prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128060000 +0000" stop="20261128070000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Morning Must-Haves</title>
+    <desc lang="en">LIVE Natalia kicks off the morning with fresh outlet-priced offers, highlighting top picks to start your day right. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128070000 +0000" stop="20261128080000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Fresh Morning Finds</title>
+    <desc lang="en">LIVE Natalia showcases new morning bargains, from home essentials to lifestyle upgrades, all at unbeatable prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128080000 +0000" stop="20261128090000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Wrinkle Filling Cream Revolution</title>
+    <desc lang="en">LIVE Natalia introduces the Wrinkle Filling Cream that smooths fine lines instantly, delivering a youthful glow you can see. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128090000 +0000" stop="20261128100000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Power Pad Maxi Boost</title>
+    <desc lang="en">LIVE Natalia presents the Power Pad Maxi, a compact fitness tool that tones muscles while you relax at home. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128100000 +0000" stop="20261128110000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Collagen Duo Youth Elixir</title>
+    <desc lang="en">LIVE Genevieve reveals the Numii Collagen Duo, a dual-action formula that supports skin elasticity and a radiant complexion. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128110000 +0000" stop="20261128120000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">New Supplements Launch</title>
+    <desc lang="en">LIVE Genevieve showcases Mark Birch's new supplements, designed to boost energy and support daily wellbeing. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128120000 +0000" stop="20261128130000 +0000">
-    <title lang="en">Star Buy Special</title>
-    <desc lang="en">Catch our Star Buy - limited stock at jaw-dropping prices. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Lip Plumper Full-Pout Secret</title>
+    <desc lang="en">LIVE Genevieve unveils the Lab Life Lip Plumper that gives a fuller, pouty look with lasting hydration and shine. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128130000 +0000" stop="20261128140000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midday Shopping Spectacle</title>
+    <desc lang="en">LIVE Genevieve brings a midday shopping spectacle, featuring surprise offers and limited-time bargains across all categories. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128140000 +0000" stop="20261128150000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Jojoba Gold Flake Luxury</title>
+    <desc lang="en">LIVE Lindsey highlights Pure Glo Jojoba enriched with gold flakes, delivering a luxurious skin treat that glows from within. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128150000 +0000" stop="20261128160000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Collagen Duo Radiance Boost</title>
+    <desc lang="en">LIVE Lindsey presents the Numii Collagen Duo again, this time focusing on radiance-boosting ingredients for a luminous look. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128160000 +0000" stop="20261128170000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Mirror Panel Home Spa</title>
+    <desc lang="en">LIVE Lindsey showcases the Lab Life Mirror Panel, a sleek home-spa addition that enhances lighting for flawless skin routines. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128170000 +0000" stop="20261128180000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Evening Essentials</title>
+    <desc lang="en">LIVE Lindsey shares essential evening picks, from beauty must-haves to lifestyle upgrades, all at special prices tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128180000 +0000" stop="20261128190000 +0000">
-    <title lang="en">Yesterday's Pick of the Day</title>
-    <desc lang="en">Yesterday's Pick of the Day- Last Chance - very limited stock dependent! Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Prime Evening Picks</title>
+    <desc lang="en">LIVE Peter showcases prime evening selections, highlighting top-rated products perfect for winding down your day. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128190000 +0000" stop="20261128200000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Nighttime Treasure Trove</title>
+    <desc lang="en">LIVE Peter reveals a nighttime treasure trove of exclusive deals, offering limited-time discounts on premium items. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128200000 +0000" stop="20261128210000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Evening Luxury</title>
+    <desc lang="en">LIVE Peter presents late-evening luxury finds, from high-end gadgets to indulgent home accessories at irresistible prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128210000 +0000" stop="20261128220000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Vibration Plate Black</title>
+    <desc lang="en">LIVE Peter introduces the Bliss and Beyond vibration plate in sleek black, featuring a remote for full-body toning workouts. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128220000 +0000" stop="20261128230000 +0000">
-    <title lang="en">Pick of the Day</title>
-    <desc lang="en">LIVE Mike Mason has the pick of the day. Lab Life Maximus. Limited stock. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Nighttime Shopping</title>
+    <desc lang="en">LIVE Farah brings nighttime shopping excitement, unveiling fresh deals and surprise offers as the evening winds down. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261128230000 +0000" stop="20261129000000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Night Deals</title>
+    <desc lang="en">LIVE Farah wraps up the day with late-night deals, showcasing limited-stock specials you won't want to miss. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129000000 +0000" stop="20261129010000 +0000">
-    <title lang="en">Late Night Outlet Deals</title>
-    <desc lang="en">Yiannis has top products at discounted prices. Shop now and save. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Farah's Midnight Black Friday</title>
+    <desc lang="en">LIVE Farah brings the biggest midnight bargains of the year, showcasing limited-time Black Friday steals across tech, home and fashion, all priced to move fast. Call 0800 151 2345 or visit</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129010000 +0000" stop="20261129020000 +0000">
-    <title lang="en">Ideal World Outlet at 1am</title>
-    <desc lang="en">More Outlet bargains you can't resist - shop before stock runs out! Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Night Black Friday Rush</title>
+    <desc lang="en">LIVE Farah continues the Black Friday marathon, unveiling fresh door-buster deals on gadgets, décor and style, with stock disappearing fast. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129020000 +0000" stop="20261129030000 +0000">
-    <title lang="en">Ideal World After Dark 2am</title>
-    <desc lang="en">Late-night exclusives with deep discounts - perfect night owls' shopping. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midnight Best of the Day Picks</title>
+    <desc lang="en">The top products from yesterday return with fresh price cuts, offering you unbeatable value as the night rolls on. Grab them before they vanish. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129030000 +0000" stop="20261129040000 +0000">
-    <title lang="en">Ideal World After Dark 3am</title>
-    <desc lang="en">Stay up for After Dark savings - limited deals you won't see again. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Early Dawn Best of the Day Finds</title>
+    <desc lang="en">The early hours bring back yesterday's best sellers at new low prices, perfect for night-owls seeking quality bargains before sunrise. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129040000 +0000" stop="20261129050000 +0000">
-    <title lang="en">Ideal World After Dark 4am</title>
-    <desc lang="en">Night-time steals continue - grab deals before sunrise. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Pre-Sunrise Best of the Day</title>
+    <desc lang="en">As the sky lightens, discover yesterday's top picks now marked down further, delivering premium value for early shoppers ready to act. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129050000 +0000" stop="20261129060000 +0000">
-    <title lang="en">Ideal World After Dark 5am</title>
-    <desc lang="en">Final hour of After Dark - best late-night prices. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">First Light Best of the Day Deals</title>
+    <desc lang="en">Morning light reveals fresh cuts on yesterday's favourites, giving you a chance to snap up quality items before the day fully begins. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129060000 +0000" stop="20261129070000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Morning Must-Grab Deals</title>
+    <desc lang="en">LIVE Lindsey kicks off the morning with fresh bargains on home essentials and lifestyle items, perfect for early shoppers looking for top value. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129070000 +0000" stop="20261129080000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Sunrise Savings Showcase</title>
+    <desc lang="en">LIVE Lindsey welcomes the sunrise with new savings on kitchen gadgets and décor, offering limited-time price drops for savvy early birds. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129080000 +0000" stop="20261129090000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Gum Restore Revitaliser Miracle</title>
+    <desc lang="en">LIVE Lindsey showcases Gum Restore, the teeth revitaliser that promises fresher breath and brighter smiles with daily use, limited stock at a special price. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129090000 +0000" stop="20261129100000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Lab Eclipse Skin Lightening</title>
+    <desc lang="en">LIVE Lindsey presents Lab Eclipse, an advanced skin lightening formula designed to brighten complexion quickly, now available at a limited-time discount. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129100000 +0000" stop="20261129110000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Lab Life Shower Luxury Upgrade</title>
+    <desc lang="en">LIVE Peter Simon unveils Lab Life Shower, a luxury bathroom upgrade delivering spa-like experience at home, with special pricing for today only. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129110000 +0000" stop="20261129120000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Top Christmas Gift Inspirations</title>
+    <desc lang="en">LIVE Peter Simon shares his top Christmas gift inspirations, from tech gadgets to cosy home items, all priced to delight festive shoppers. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129120000 +0000" stop="20261129130000 +0000">
-    <title lang="en">Star Buy Special</title>
-    <desc lang="en">Catch our Star Buy - limited stock at jaw-dropping prices. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Faux Fur Rug Cozy Luxury</title>
+    <desc lang="en">LIVE Peter Simon highlights the Faux Fur Rug, a cosy home luxury that adds texture and warmth, now available at a special Black Friday price. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129130000 +0000" stop="20261129140000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Air Purifier Black Friday Clean</title>
+    <desc lang="en">LIVE Peter Simon demonstrates the Air Purifier, a powerful Black Friday clean-air solution that removes allergens swiftly, offered at a deep discount. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129140000 +0000" stop="20261129150000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Afternoon Deal Dash</title>
+    <desc lang="en">LIVE Genevieve brings an afternoon deal dash, featuring fast-moving offers on fashion and home items, urging viewers to act before stock runs out. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129150000 +0000" stop="20261129160000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midday Must-Buy Burst</title>
+    <desc lang="en">LIVE Genevieve delivers a midday must-buy burst, showcasing limited-time steals on accessories and décor, perfect for shoppers seeking instant value. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129160000 +0000" stop="20261129170000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Fashion Finds Afternoon</title>
+    <desc lang="en">LIVE Genevieve presents fashion finds for the afternoon, highlighting trendy pieces and accessories at special prices for style-savvy viewers. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129170000 +0000" stop="20261129180000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Evening Style Spotlight</title>
+    <desc lang="en">LIVE Genevieve showcases evening style spotlight, featuring elegant outfits and accessories ideal for night outings, all at limited-time discounts. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129180000 +0000" stop="20261129190000 +0000">
-    <title lang="en">Yesterday's Pick of the Day</title>
-    <desc lang="en">Yesterday's Pick of the Day- Last Chance - very limited stock dependent! Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Winter Heater Essential Warmth</title>
+    <desc lang="en">LIVE Peter Simon highlights the winter heater essential, delivering fast, cosy warmth for chilly evenings, now at a special Black Friday rate. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129190000 +0000" stop="20261129200000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Rapid Cloth Dryer Solution</title>
+    <desc lang="en">LIVE Peter Simon introduces a rapid cloth dryer solution that cuts drying time dramatically, perfect for busy households seeking efficiency. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129200000 +0000" stop="20261129210000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Leather Jacket Black Friday Offer</title>
+    <desc lang="en">LIVE Peter Simon reveals a leather jacket Black Friday luxe offer, a premium outerwear piece at a remarkable price for style-focused shoppers. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129210000 +0000" stop="20261129220000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Molton Brown Black Friday Luxury</title>
+    <desc lang="en">LIVE Peter Simon presents a Molton Brown Black Friday spa luxury set, delivering indulgent fragrances and care at a limited-time discount. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129220000 +0000" stop="20261129230000 +0000">
-    <title lang="en">Pick of the Day</title>
-    <desc lang="en">LIVE Mike Mason has the pick of the day. Lab Life Maximus. Limited stock. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Night Treasure</title>
+    <desc lang="en">LIVE Yiannis Morgan guides viewers through late night treasure picks, showcasing exclusive offers that disappear as the night ends. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261129230000 +0000" stop="20261130000000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midnight Deal</title>
+    <desc lang="en">LIVE Yiannis Morgan closes the day with a midnight deal roundup, featuring final price cuts on top products before the channel signs off. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130000000 +0000" stop="20261130010000 +0000">
-    <title lang="en">Late Night Outlet Deals</title>
-    <desc lang="en">Yiannis has top products at discounted prices. Shop now and save. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midnight Black Friday Deal</title>
+    <desc lang="en">LIVE Yiannis Morgan launches the night's biggest Black Friday steals, with limited-time prices that vanish fast. Act now and save big. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130010000 +0000" stop="20261130020000 +0000">
-    <title lang="en">Ideal World Outlet at 1am</title>
-    <desc lang="en">More Outlet bargains you can't resist - shop before stock runs out! Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Night Black Friday Deal</title>
+    <desc lang="en">LIVE Yiannis Morgan keeps the Black Friday momentum alive, unveiling fresh door-buster offers that disappear at sunrise. Grab yours before they're gone. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130020000 +0000" stop="20261130030000 +0000">
-    <title lang="en">Ideal World After Dark 2am</title>
-    <desc lang="en">Late-night exclusives with deep discounts - perfect night owls' shopping. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Best of the Day Overnight</title>
+    <desc lang="en">The top daily steals roll into the early hours, offering fresh bargains while you sleep. Snap them up before the morning rush begins. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130030000 +0000" stop="20261130040000 +0000">
-    <title lang="en">Ideal World After Dark 3am</title>
-    <desc lang="en">Stay up for After Dark savings - limited deals you won't see again. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Best of the Day Overnight</title>
+    <desc lang="en">The top daily steals roll into the early hours, offering fresh bargains while you sleep. Snap them up before the morning rush begins. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130040000 +0000" stop="20261130050000 +0000">
-    <title lang="en">Ideal World After Dark 4am</title>
-    <desc lang="en">Night-time steals continue - grab deals before sunrise. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Best of the Day Overnight</title>
+    <desc lang="en">The top daily steals roll into the early hours, offering fresh bargains while you sleep. Snap them up before the morning rush begins. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130050000 +0000" stop="20261130060000 +0000">
-    <title lang="en">Ideal World After Dark 5am</title>
-    <desc lang="en">Final hour of After Dark - best late-night prices. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Best of the Day Overnight</title>
+    <desc lang="en">The top daily steals roll into the early hours, offering fresh bargains while you sleep. Snap them up before the morning rush begins. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130060000 +0000" stop="20261130070000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Morning Must-Haves Deals Now</title>
+    <desc lang="en">LIVE Natalia kicks off the morning with fresh picks to brighten your day, from kitchen gadgets to cosy home items, all at great value. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130070000 +0000" stop="20261130080000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Early Day Essentials</title>
+    <desc lang="en">LIVE Natalia showcases essential finds to power your morning routine, featuring smart tech and lifestyle upgrades at tempting prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130080000 +0000" stop="20261130090000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Gum Restore Smile Boost Now</title>
+    <desc lang="en">LIVE Natalia reveals the Gum Restore system that helps freshen breath and support healthy gums, backed by dental experts. Limited stock today. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130090000 +0000" stop="20261130100000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Lab Eclipse Night Cleaner</title>
+    <desc lang="en">LIVE Natalia demonstrates Lab Eclipse, the powerful cleaner that lifts stubborn stains with a night-time formula, perfect for busy households. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130100000 +0000" stop="20261130110000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Lab Life Spa Shower Deal</title>
+    <desc lang="en">LIVE Sally brings the Lab Life Shower, a spa-like experience at home, delivering soothing streams and revitalising skin care in minutes. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130110000 +0000" stop="20261130120000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Christmas Gift Guide Picks</title>
+    <desc lang="en">LIVE Sally shares hand-picked Christmas gift ideas for every loved one, from tech toys to cosy home accessories, all at festive prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130120000 +0000" stop="20261130130000 +0000">
-    <title lang="en">Star Buy Special</title>
-    <desc lang="en">Catch our Star Buy - limited stock at jaw-dropping prices. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Faux Fur Rug Luxe Upgrade</title>
+    <desc lang="en">LIVE Sally unveils the Faux Fur Rug, a plush addition that adds warmth and style to any room, crafted from premium synthetic fibres. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130130000 +0000" stop="20261130140000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Air Purifier BF Clean Miracle</title>
+    <desc lang="en">LIVE Sally presents the Air Purifier Black Friday deal, a compact unit that removes allergens and odors, delivering fresher indoor air instantly. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130140000 +0000" stop="20261130150000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Afternoon Picks With Genevieve</title>
+    <desc lang="en">LIVE Genevieve highlights afternoon essentials, from kitchen helpers to beauty must-haves, all priced to move before the evening rush. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130150000 +0000" stop="20261130160000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midday Must-Haves With Genevieve</title>
+    <desc lang="en">LIVE Genevieve showcases midday must-haves, featuring smart gadgets and stylish accessories that add value to everyday life. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130160000 +0000" stop="20261130170000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Style Spotlight With Genevieve</title>
+    <desc lang="en">LIVE Genevieve dives into fashion and accessories, revealing trend-setting pieces that transform any outfit for less. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130170000 +0000" stop="20261130180000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Evening Glam Picks Genevieve</title>
+    <desc lang="en">LIVE Genevieve curates evening glamour, offering sparkling jewellery and chic bags perfect for night-out looks at special prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130180000 +0000" stop="20261130190000 +0000">
-    <title lang="en">Yesterday's Pick of the Day</title>
-    <desc lang="en">Yesterday's Pick of the Day- Last Chance - very limited stock dependent! Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Winter Heater Essential Warm</title>
+    <desc lang="en">LIVE Peter Simon reveals the Winter Heater Essential, a compact unit delivering fast, cosy warmth for chilly evenings, ideal for any room. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130190000 +0000" stop="20261130200000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Cloth Dryer Fast Fresh Finish</title>
+    <desc lang="en">LIVE Peter Simon shows the Cloth Dryer that delivers rapid drying while preserving fabric softness, perfect for busy households. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130200000 +0000" stop="20261130210000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Leather Jacket Luxe BF Deal</title>
+    <desc lang="en">LIVE Peter Simon presents the Leather Jacket Black Friday deal, a premium leather piece offering timeless style and comfort at a steal. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130210000 +0000" stop="20261130220000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Molton Brown Spa Luxury Set</title>
+    <desc lang="en">LIVE Peter Simon unveils the Molton Brown Black Friday Spa Luxury Set, a curated collection of premium toiletries for indulgent evenings. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130220000 +0000" stop="20261130230000 +0000">
-    <title lang="en">Pick of the Day</title>
-    <desc lang="en">LIVE Mike Mason has the pick of the day. Lab Life Maximus. Limited stock. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Late Night Finds With Yiannis</title>
+    <desc lang="en">LIVE Yiannis Morgan brings late-night bargains across the store, spotlighting hidden gems and exclusive offers you won't want to miss. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261130230000 +0000" stop="20261201000000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <title lang="en">Midnight Must-Haves Yiannis</title>
+    <desc lang="en">LIVE Yiannis Morgan wraps up the night with a final round of midnight must-haves, from tech gadgets to home comforts, at unbeatable prices. Call 0800 151 2345 or visit idealworld.tv</desc>
   </programme>
   <programme channel="IdealWorld.uk" start="20261201000000 +0000" stop="20261201010000 +0000">
     <title lang="en">Late Night Outlet Deals</title>
@@ -171500,22 +171421,22 @@
   </programme>
   <programme channel="LondonTV.uk" start="20261128000000 +0000" stop="20261128010000 +0000">
     <title lang="en">UK Crime Files: A Murder In The Family</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: The body of EastEnders actress Gemma McCluskie was discovered in Regent's Canal. Dogged detective work and forensic examination eventually led police to her brother Tony.</desc>
     <icon src="http://img.freeviewplay.net/e3c228078a6cd67d4f6e3731ed8f729b6?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261128010000 +0000" stop="20261128020000 +0000">
     <title lang="en">UK Crime Files: Released To Kill</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: A man has been murdered inside his flat, and the killer was standing in front of them and committed the crime while under observation of the health service.</desc>
     <icon src="http://img.freeviewplay.net/e78f4d38d70aee0d1d7e12245d90d7fc1?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261128020000 +0000" stop="20261128030000 +0000">
     <title lang="en">New Scotland Yard Files</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">The Murder of Cathy Marlow: Current and former New Scotland Yard detectives open their files to tell the inside stories of how they caught some of the capital's most notorious killers.</desc>
     <icon src="http://img.freeviewplay.net/efdcf06a94355434e0c9a85577998f35d?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261128030000 +0000" stop="20261128040000 +0000">
     <title lang="en">Murder UK</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">The Spree: This true crime series sees criminologist David Wilson investigate UK murder cases, revealing motives, patterns, and the psychology of killers.</desc>
     <icon src="http://img.freeviewplay.net/ed85910fdec73f8b6b8430698887e2a44?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261128040000 +0000" stop="20261128045000 +0000">
@@ -190477,7 +190398,7 @@
     <desc lang="en">Discover our range of innovative hi-tech gifts, carefully selected to please the gadget-lover in your life.</desc>
   </programme>
   <programme channel="QVCExtra.uk" start="20261129020000 +0000" stop="20261129030000 +0000">
-    <title lang="en">Christmas Gift Ideas with Hisense</title>
+    <title lang="en">Christmas Gifts with Hisense</title>
     <desc lang="en">Explore the best Christmas gift ideas with Hisense! From cutting-edge tech to sophisticated gifts, there's something for everyone in the family.</desc>
   </programme>
   <programme channel="QVCExtra.uk" start="20261129030000 +0000" stop="20261129040000 +0000">
@@ -190485,7 +190406,7 @@
     <desc lang="en">Explore the best Christmas gift ideas with Hisense! From cutting-edge tech to sophisticated gifts, there's something for everyone in the family.</desc>
   </programme>
   <programme channel="QVCExtra.uk" start="20261129040000 +0000" stop="20261129050000 +0000">
-    <title lang="en">Christmas Gift Ideas with Hisense</title>
+    <title lang="en">Christmas Gifts with Hisense</title>
     <desc lang="en">Explore the best Christmas gift ideas with Hisense! From cutting-edge tech to sophisticated gifts, there's something for everyone in the family.</desc>
   </programme>
   <programme channel="QVCExtra.uk" start="20261129050000 +0000" stop="20261129060000 +0000">
@@ -191165,8 +191086,8 @@
     <desc lang="en">Elevate your style with our Fashion Sale, offering up to 40% off! Be quick, there are limited quantities left, so seize these fabulous deals now!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261129040000 +0000" stop="20261129050000 +0000">
-    <title lang="en">Black Friday Fashion Deals</title>
-    <desc lang="en">Join us for an exciting live show, filled with incredible Black Friday offers available on a whole host of brilliant fashion products.</desc>
+    <title lang="en">Black Friday Accessories Deals</title>
+    <desc lang="en">Discover our biggest and best deals on a range of accessories at great promotional prices.</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261129050000 +0000" stop="20261129060000 +0000">
     <title lang="en">Helene Berman London</title>
@@ -191181,8 +191102,8 @@
     <desc lang="en">Join us for an exciting live show, filled with incredible Black Friday offers available on a whole host of brilliant fashion products.</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261129080000 +0000" stop="20261129090000 +0000">
-    <title lang="en">Fashion on Friday</title>
-    <desc lang="en">Showcasing great colours, quality fabrics, exciting shapes and free fashion advice. Our ranges are made for real women who demand good quality, realistic prices and clothes that look and feel great!</desc>
+    <title lang="en">Black Friday with Julia</title>
+    <desc lang="en">Let's go Black Friday shopping with Julia Roberts! Join us for free fashion advice and ranges for real women who demand good quality, realistic prices, and clothes that fit and make you feel great.</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261129090000 +0000" stop="20261129100000 +0000">
     <title lang="en">Fashion Sale up to 40% off</title>
@@ -195356,7 +195277,9 @@
   <programme channel="QuestPlus1.uk" start="20261202053000 +0000" stop="20261202060000 +0000">
     <title lang="en">How It's Made</title>
     <desc lang="en">More everyday items are put under the microscope as we discover how carburettors, air conditioners and sugar are made. S12, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/68cf46fc-62d1-43c5-af88-4f3766575159/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/af819c12-604c-3541-8615-2384d407fead/cover"/>
+    <episode-num system="xmltv_ns">11.3.0</episode-num>
+    <episode-num system="onscreen">S12E4</episode-num>
   </programme>
   <programme channel="QuestPlus1.uk" start="20261202060000 +0000" stop="20261202063000 +0000">
     <title lang="en">Teleshopping</title>
@@ -195552,7 +195475,9 @@
   <programme channel="QuestPlus1.uk" start="20261203053000 +0000" stop="20261203060000 +0000">
     <title lang="en">How It's Made</title>
     <desc lang="en">More everyday items are put under the microscope as we discover how carbon fibre car parts, hand dryers, recycled polyester yarn and fleece are made. S12, Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c5f15d3a-973f-40ae-ae9e-2e8a66a0a40e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/969e8bfb-2ae5-3be6-b24e-feb63cb5309e/cover"/>
+    <episode-num system="xmltv_ns">11.5.0</episode-num>
+    <episode-num system="onscreen">S12E6</episode-num>
   </programme>
   <programme channel="QuestPlus1.uk" start="20261203060000 +0000" stop="20261203063000 +0000">
     <title lang="en">Teleshopping</title>
@@ -195753,7 +195678,9 @@
   <programme channel="QuestPlus1.uk" start="20261204053000 +0000" stop="20261204060000 +0000">
     <title lang="en">How It's Made</title>
     <desc lang="en">More everyday items are put under the microscope. What does it take to make metal detectors, rum, Tiffany reproductions and aircraft engines? S12, Ep8</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2df2ab49-a954-4021-829e-33dae44144af/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/1c742662-8c93-3afd-8006-a12aec9ec9e5/cover"/>
+    <episode-num system="xmltv_ns">11.7.0</episode-num>
+    <episode-num system="onscreen">S12E8</episode-num>
   </programme>
   <programme channel="QuestPlus1.uk" start="20261204060000 +0000" stop="20261204063000 +0000">
     <title lang="en">Teleshopping</title>
@@ -204019,10 +203946,6 @@
     <title lang="en">The Place Beyond The Pines</title>
     <desc lang="en">A former motorcycle stunt rider turns to crime to support his family, leading to a conflict with a troubled, ambitious cop. Crime drama, starring Ryan Gosling and Bradley Cooper.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f55169ba-c93a-4bf5-bf7f-af99ce686e17/cover"/>
-  </programme>
-  <programme channel="RTEKidsJr.ie" start="20261127190000 +0000" stop="20261128000000 +0000">
-    <title lang="en">Programmes Start at 07:00</title>
-    <desc lang="en">Programmes Start at 07:00.</desc>
   </programme>
   <programme channel="RTEKidsJr.ie" start="20261128000000 +0000" stop="20261128070000 +0000">
     <title lang="en">Programmes Start at 07:00</title>
@@ -212398,10 +212321,6 @@
     <title lang="en">An Taobh Tuathail</title>
     <desc lang="en">Ceol nua éagsúil do chách, á chur i láthair ag Cian Ó Cíobháin.</desc>
   </programme>
-  <programme channel="RadioX.uk" start="20261127190000 +0000" stop="20261127230000 +0000">
-    <title lang="en">Indie Night</title>
-    <desc lang="en">Rich Wolfenden plays non-stop rock 'n' roll floor-fillers | @RadioX</desc>
-  </programme>
   <programme channel="RadioX.uk" start="20261127230000 +0000" stop="20261128020000 +0000">
     <title lang="en">X-Posure with John Kennedy</title>
     <desc lang="en">Radio X's guru of new music brings you the essential tracks you need to hear, with sessions, interviews and more.</desc>
@@ -217787,9 +217706,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/9b96eb16-a242-40f6-8375-0b68e68380f8/cover"/>
   </programme>
   <programme channel="S4C.uk" start="20261128123000 +0000" stop="20261128153500 +0000">
-    <title lang="en">Clwb Rygbi Rhyngwladol: Cymru v Japan</title>
+    <title lang="en">Clwb Rygbi: Cymru v Japan</title>
     <desc lang="en">Wales v Japan in the 9th place Final of the 2026 Nations Championship. K/O  1:10pm. Cymru v Japan yn Allianz Stadium, Twickenham C/G: 1:10yp.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/05bf299f-2b11-468f-9581-1aff3382a12f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9fa34fd4-8f0b-4939-bdd7-50fbf0961989/cover"/>
   </programme>
   <programme channel="S4C.uk" start="20261128153500 +0000" stop="20261128161000 +0000">
     <title lang="en">Richard Holt: Yr Academi Felys</title>
@@ -218442,8 +218361,12 @@
     <episode-num system="onscreen">S1E9</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261201062500 +0000" stop="20261201063000 +0000">
-    <title lang="en">New: Wonderblocks</title>
+    <title lang="en">New: Blociau Cwestiynu</title>
+    <desc lang="en">Mae Cer yn cael popeth a phawb i symud! One aiff pethau o le - tan i Stop gyrraedd. Wonderblock Go gets everything and everyone moving! But things go wrong until Wonderblock Stop arrives.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9bf708c6-533b-4514-99ce-a03596847c06/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261201063000 +0000" stop="20261201064500 +0000">
     <title lang="en">Guto Gwningen</title>
@@ -219124,6 +219047,7 @@
   </programme>
   <programme channel="S4C.uk" start="20261203062500 +0000" stop="20261203063000 +0000">
     <title lang="en">New: Wonderblocks</title>
+    <desc lang="en">Rhaglen animeiddio i blant cyn-ysgol sy'n dysgu rhesymeg a datrys problemau mewn ffordd hwyliog. Pre-school animation show teaching logic and problem-solving in a fun way.</desc>
     <premiere/>
   </programme>
   <programme channel="S4C.uk" start="20261203063000 +0000" stop="20261203064500 +0000">
@@ -225155,8 +225079,8 @@
     <icon src="https://images.metadata.sky.com/pd-image/09a4f0eb-19c9-469e-bbb7-bfe17955c682/cover"/>
   </programme>
   <programme channel="SkyArts.ie" start="20261202020000 +0000" stop="20261202030000 +0000">
-    <title lang="en">New: Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">New: Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
@@ -225315,8 +225239,8 @@
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
   <programme channel="SkyArts.ie" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="en">New: Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">New: Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
@@ -225497,8 +225421,8 @@
     <episode-num system="onscreen">S5E17</episode-num>
   </programme>
   <programme channel="SkyArts.ie" start="20261203190000 +0000" stop="20261203200000 +0000">
-    <title lang="en">Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
     <episode-num system="onscreen">S13E9</episode-num>
@@ -226331,8 +226255,8 @@
     <icon src="https://images.metadata.sky.com/pd-image/09a4f0eb-19c9-469e-bbb7-bfe17955c682/cover"/>
   </programme>
   <programme channel="SkyArts.uk" start="20261202020000 +0000" stop="20261202030000 +0000">
-    <title lang="en">New: Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">New: Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
@@ -226491,8 +226415,8 @@
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
   <programme channel="SkyArts.uk" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="en">New: Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">New: Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
@@ -226673,8 +226597,8 @@
     <episode-num system="onscreen">S5E17</episode-num>
   </programme>
   <programme channel="SkyArts.uk" start="20261203190000 +0000" stop="20261203200000 +0000">
-    <title lang="en">Portrait Artist Of The Year</title>
-    <desc lang="en">...Year 2026. New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
+    <title lang="en">Portrait Artist Of The Year 2026</title>
+    <desc lang="en">New. Nine artists paint Bridgerton actors Ruth Gemmell and Daniel Francis in a Regency challenge. Which three will make the final? (S13, ep 9)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/205bce6d-1d49-4d96-a602-76d57f426c9f/cover"/>
     <episode-num system="xmltv_ns">12.8.0</episode-num>
     <episode-num system="onscreen">S13E9</episode-num>
@@ -273679,6 +273603,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week. (HD)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOne.ie" start="20261128120000 +0000" stop="20261128123000 +0000">
     <title lang="en">Heathrow</title>
@@ -273790,6 +273716,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week. (HD)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOne.ie" start="20261129120000 +0000" stop="20261129123000 +0000">
     <title lang="en">Heathrow</title>
@@ -273880,6 +273808,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week. (HD)</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOne.ie" start="20261130100000 +0000" stop="20261130123000 +0000">
     <title lang="en">This Morning</title>
@@ -274670,6 +274600,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOnePlus1.ie" start="20261128130000 +0000" stop="20261128133000 +0000">
     <title lang="en">Heathrow</title>
@@ -274781,6 +274713,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOnePlus1.ie" start="20261129130000 +0000" stop="20261129133000 +0000">
     <title lang="en">Heathrow</title>
@@ -274871,6 +274805,8 @@
     <title lang="en">Ireland AM</title>
     <desc lang="en">Ireland's longest-running breakfast show. Bringing you news, entertainment and lifestyle content, as well as stories from communities across the country, seven days a week.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5e9da946-c9b3-45dc-94f5-e0503d944eb1/cover"/>
+    <episode-num system="xmltv_ns">2024.319.0</episode-num>
+    <episode-num system="onscreen">S2025E320</episode-num>
   </programme>
   <programme channel="VirginMediaOnePlus1.ie" start="20261130110000 +0000" stop="20261130133000 +0000">
     <title lang="en">This Morning</title>
