@@ -14816,7 +14816,7 @@
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20261205093000 +0000" stop="20261205100000 +0000">
     <title lang="en">UpFront</title>
-    <desc lang="en">Ep.28 Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc lang="en">Ep.28 Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/283cb6af-181c-4c1e-8eb3-78d0361b9cdf/cover"/>
     <episode-num system="xmltv_ns">2024.27.0</episode-num>
     <episode-num system="onscreen">S2025E28</episode-num>
@@ -14964,7 +14964,7 @@
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20261206033000 +0000" stop="20261206040000 +0000">
     <title lang="en">UpFront</title>
-    <desc lang="en">Ep.28 Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc lang="en">Ep.28 Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/283cb6af-181c-4c1e-8eb3-78d0361b9cdf/cover"/>
     <episode-num system="xmltv_ns">2024.27.0</episode-num>
     <episode-num system="onscreen">S2025E28</episode-num>
@@ -15286,7 +15286,7 @@
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20261207163000 +0000" stop="20261207170000 +0000">
     <title lang="en">UpFront</title>
-    <desc lang="en">Ep.28 Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc lang="en">Ep.28 Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/283cb6af-181c-4c1e-8eb3-78d0361b9cdf/cover"/>
     <episode-num system="xmltv_ns">2024.27.0</episode-num>
     <episode-num system="onscreen">S2025E28</episode-num>
@@ -15406,7 +15406,7 @@
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20261208063000 +0000" stop="20261208070000 +0000">
     <title lang="en">UpFront</title>
-    <desc lang="en">Ep.28 Frank, blunt and inquisitive, UpFront cuts through the headlines to get to the heart of the matter with influential guests and newsmakers.</desc>
+    <desc lang="en">Ep.28 Marc Lamont Hill discusses the impact of the Iran war on Iranian society and the wider region with Iranian-American scholar Hamid Dabashi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/283cb6af-181c-4c1e-8eb3-78d0361b9cdf/cover"/>
     <episode-num system="xmltv_ns">2024.27.0</episode-num>
     <episode-num system="onscreen">S2025E28</episode-num>
@@ -20286,15 +20286,10 @@
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/eaeec817-7e33-4a0c-9a02-c3bd8043f8df/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261205153000 +0000" stop="20261205154500 +0000">
+  <programme channel="BBCNews.uk" start="20261205153000 +0000" stop="20261205160000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/279e0583-74a5-46c9-9a71-be2cfa7d3be3/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261205154500 +0000" stop="20261205160000 +0000">
-    <title lang="en">Newswatch</title>
-    <desc lang="en">Did BBC News give too much airtime this week to Huw Edwards and Channel 4's documentary about him?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a13db5b-dd1f-414c-8026-20059811bf97/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261205160000 +0000" stop="20261205163000 +0000">
     <title lang="en">BBC News</title>
@@ -20564,7 +20559,7 @@
   </programme>
   <programme channel="BBCNews.uk" start="20261206203000 +0000" stop="20261206210000 +0000">
     <title lang="en">Newscast</title>
-    <desc lang="en">Lighthearted discussion of the day's news.</desc>
+    <desc lang="en">The PM likes being popular, but can he take decisions that make the public feel bad?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2a6214a2-eeeb-41be-aac4-2f17031bf02c/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261206210000 +0000" stop="20261206220000 +0000">
@@ -38913,7 +38908,7 @@
   <programme channel="BBCParliament.uk" start="20261205031000 +0000" stop="20261205040000 +0000">
     <title lang="en">Senedd Cymru - Welsh Parliament - Childcare Statement</title>
     <desc lang="en">Coverage of the statement by Sioned Williams on the expansion of free childcare provision.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fa622827-08e1-4af2-bf66-c641bd34b9ea/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/37c03414-6836-44b6-a5c4-0ebf396b322a/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261205040000 +0000" stop="20261205044500 +0000">
     <title lang="en">Senedd Cymru - Welsh Parliament...</title>
@@ -39446,7 +39441,7 @@
   </programme>
   <programme channel="BBCR1.uk" start="20261205110000 +0000" stop="20261205130000 +0000">
     <title lang="en">Radio 1 Group Chat with Vicky and Charley</title>
-    <desc lang="en">Vicky and Charley get you weekend ready with the best music, gossip and good vibes.</desc>
+    <desc lang="en">Listeners share the wildest ways people have slid back into their lives... plus Algo-Rhythm returns!</desc>
   </programme>
   <programme channel="BBCR1.uk" start="20261205130000 +0000" stop="20261205160000 +0000">
     <title lang="en">Sam and Danni</title>
@@ -39522,7 +39517,7 @@
   </programme>
   <programme channel="BBCR1.uk" start="20261206103200 +0000" stop="20261206130000 +0000">
     <title lang="en">Radio 1 Group Chat with Vicky and Charley</title>
-    <desc lang="en">Vicky and Charley are here with the biggest Group Chat of the week!</desc>
+    <desc lang="en">Vicky and Minah want to hear the three words that sum up your week. Plus the rogue quiz returns!</desc>
   </programme>
   <programme channel="BBCR1.uk" start="20261206130000 +0000" stop="20261206140000 +0000">
     <title lang="en">Radio 1 00s with Sam and Danni</title>
@@ -39930,7 +39925,7 @@
   </programme>
   <programme channel="BBCR1X.uk" start="20261205100000 +0000" stop="20261205130000 +0000">
     <title lang="en">Fee Mak</title>
-    <desc lang="en">Fee brings you huge tunes for your Saturday morning. @1Xtra on social.</desc>
+    <desc lang="en">Workshopping the team name. Fiji, Fee Gee or Fi Gi?! However you spell it. Are you in?</desc>
   </programme>
   <programme channel="BBCR1X.uk" start="20261205130000 +0000" stop="20261205160000 +0000">
     <title lang="en">Joelah Noble</title>
@@ -39938,7 +39933,7 @@
   </programme>
   <programme channel="BBCR1X.uk" start="20261205160000 +0000" stop="20261205190000 +0000">
     <title lang="en">Snoochie Shy and Manga Saint Hilare</title>
-    <desc lang="en">Snoochie Shy and Manga Saint Hilare hype up your Saturday afternoon. @1Xtra on social.</desc>
+    <desc lang="en">Trey and Jae Richards Join Snoochie Shy and Manga Saint Hilare to speak on the return of Office Movers. Contains strong language.</desc>
   </programme>
   <programme channel="BBCR1X.uk" start="20261205190000 +0000" stop="20261205210000 +0000">
     <title lang="en">1Xtra's Pre-Party Show with DJ Target</title>
@@ -40154,7 +40149,7 @@
   </programme>
   <programme channel="BBCR1X.uk" start="20261208230000 +0000" stop="20261209010000 +0000">
     <title lang="en">Manga Saint Hilare</title>
-    <desc lang="en">The best in grime and the latest news from the scene with Manga. @1Xtra on social. Contains strong language.</desc>
+    <desc lang="en">Acen Jones does this weeks 32 Degreeze Freestyle and producer MoreNightb does a guest mix. Contains strong language.</desc>
   </programme>
   <programme channel="BBCR1X.uk" start="20261209010000 +0000" stop="20261209023000 +0000">
     <title lang="en">1Xtra's Rave Show with Jeremiah Asiamah</title>
@@ -40450,7 +40445,7 @@
   </programme>
   <programme channel="BBCR2.uk" start="20261206000000 +0000" stop="20261206010000 +0000">
     <title lang="en">CMA Music Festival 2026</title>
-    <desc lang="en">4/5. Shelly Fairchild with highlights of the CMA Music Festival 2026 in Nashville including Luke Bryan, Riley Green, Bailey Zimmerman, Carly Pearce, HARDY and the Jack Wharff Band.</desc>
+    <desc lang="en">4/5. Shelly Fairchild with highlights of the CMA Music Festival 2026 in Nashville including Luke Bryan, Riley Green, Bailey Zimmerman, Carly Pearce, HARDY and The Jack Wharff Band.</desc>
   </programme>
   <programme channel="BBCR2.uk" start="20261206010000 +0000" stop="20261206020000 +0000">
     <title lang="en">CMA Music Festival 2026</title>
@@ -42414,7 +42409,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261205070000 +0000" stop="20261205090000 +0000">
     <title lang="en">Today</title>
-    <desc lang="en">News and current affairs, including Sports Desk, Weather and Thought for the Day.</desc>
+    <desc lang="en">Tech bosses have endorsed the King's ten-point plan for making sure humans maintain control over AI. Will it make any practical difference to the artificial intelligence race?</desc>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261205090000 +0000" stop="20261205100000 +0000">
     <title lang="en">Saturday Live</title>
@@ -42482,7 +42477,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261205180000 +0000" stop="20261205181500 +0000">
     <title lang="en">Six O'Clock News</title>
-    <desc lang="en">National and international news from BBC Radio 4.</desc>
+    <desc lang="en">Blaise Metreweli warns the development of AI could lead to a period of 'broad, complex cyber distruption', and MI6 was tracking 'potentially catastrophic risks'.</desc>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261205181500 +0000" stop="20261205190000 +0000">
     <title lang="en">Loose Ends</title>
@@ -43518,7 +43513,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261205070000 +0000" stop="20261205090000 +0000">
     <title lang="en">Today</title>
-    <desc lang="en">News and current affairs, including Sports Desk, Weather and Thought for the Day.</desc>
+    <desc lang="en">Tech bosses have endorsed the King's ten-point plan for making sure humans maintain control over AI. Will it make any practical difference to the artificial intelligence race?</desc>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261205090000 +0000" stop="20261205100000 +0000">
     <title lang="en">Saturday Live</title>
@@ -43586,7 +43581,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261205180000 +0000" stop="20261205181500 +0000">
     <title lang="en">Six O'Clock News</title>
-    <desc lang="en">National and international news from BBC Radio 4.</desc>
+    <desc lang="en">Blaise Metreweli warns the development of AI could lead to a period of 'broad, complex cyber distruption', and MI6 was tracking 'potentially catastrophic risks'.</desc>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261205181500 +0000" stop="20261205190000 +0000">
     <title lang="en">Loose Ends</title>
@@ -44596,17 +44591,17 @@
     <title lang="en">5 Live Sport</title>
     <desc lang="en">Mark Chapman is joined by Ashley Williams, Andy Reid, Rachel Corsie and Statman Dave for build-up to the day's sporting action, plus updates from Chelsea v Liverpool.</desc>
   </programme>
-  <programme channel="BBCR5L.uk" start="20261205145500 +0000" stop="20261205170000 +0000">
+  <programme channel="BBCR5L.uk" start="20261205145500 +0000" stop="20261205163000 +0000">
     <title lang="en">Premier League Football</title>
-    <desc lang="en">Live commentary of Manchester United v Coventry City in the Premier League, with updates from across today's 3pm matches in the Premier League, EFL and Scottish Premiership.</desc>
+    <desc lang="en">Around the grounds football coverage as Manchester United v Coventry City is delayed. With updates from across today's matches in the Premier League, EFL and Scottish Premiership.</desc>
   </programme>
-  <programme channel="BBCR5L.uk" start="20261205170000 +0000" stop="20261205173000 +0000">
-    <title lang="en">Sports Report</title>
-    <desc lang="en">Reports, results and reaction to the day's big sports stories.</desc>
-  </programme>
-  <programme channel="BBCR5L.uk" start="20261205173000 +0000" stop="20261205193000 +0000">
+  <programme channel="BBCR5L.uk" start="20261205163000 +0000" stop="20261205183000 +0000">
     <title lang="en">Premier League Football</title>
-    <desc lang="en">Live football commentary of Nottingham Forest v Brighton &amp; Hove Albion in the Premier League. Plus updates from England v Ukraine in their Women's World Cup qualifier, second leg.</desc>
+    <desc lang="en">Live commentary of Manchester United v Coventry City in the Premier League after kick off was delayed.</desc>
+  </programme>
+  <programme channel="BBCR5L.uk" start="20261205183000 +0000" stop="20261205193000 +0000">
+    <title lang="en">Premier League Football</title>
+    <desc lang="en">Live football commentary of Nottingham Forest v Brighton &amp; Hove Albion in the Premier League.</desc>
   </programme>
   <programme channel="BBCR5L.uk" start="20261205193000 +0000" stop="20261205210000 +0000">
     <title lang="en">606</title>
@@ -44916,9 +44911,13 @@
     <title lang="en">Premier League Football</title>
     <desc lang="en">Live football commentary of Leeds United v Ipswich Town in the Premier League.</desc>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261205170000 +0000" stop="20261205193000 +0000">
-    <title lang="en">Football</title>
-    <desc lang="en">Live football commentary of England v Ukraine in the 2nd leg of their Women's World Cup qualifier.</desc>
+  <programme channel="BBCR5SX.uk" start="20261205170000 +0000" stop="20261205172500 +0000">
+    <title lang="en">This Is Sports Extra</title>
+    <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
+  </programme>
+  <programme channel="BBCR5SX.uk" start="20261205172500 +0000" stop="20261205193000 +0000">
+    <title lang="en">Premier League Football</title>
+    <desc lang="en">Live football commentary of Nottingham Forest v Brighton &amp; Hove Albion in the Premier League.</desc>
   </programme>
   <programme channel="BBCR5SX.uk" start="20261205193000 +0000" stop="20261205195500 +0000">
     <title lang="en">This Is Sports Extra</title>
@@ -45101,7 +45100,7 @@
     <desc lang="en">Jamz is joined on the show by New York singer, songwriter Cleo Reed to talk about their new EP, Is This How Empires Die?, which questions the promise of American freedom.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261205150000 +0000" stop="20261205180000 +0000">
-    <title lang="en">Gilles Peterson</title>
+    <title lang="en">Zakia Sewell</title>
     <desc lang="en">Zakia invites the eclectic drummer Valentina Magaletti into the studio and plays music from Tulei, David Axelrod, Zouratié Koné &amp; The Astral Synth Transmitters, and more.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261205180000 +0000" stop="20261205210000 +0000">
@@ -45210,7 +45209,7 @@
   </programme>
   <programme channel="BBCR6M.uk" start="20261208000000 +0000" stop="20261208010000 +0000">
     <title lang="en">In Their Own Words: The Cure</title>
-    <desc lang="en">Robert Smith from the BBC Archive, including a 2004 John Peel show and an exclusive interview with Matt Everitt ahead of his 2018 Meltdown Festival.</desc>
+    <desc lang="en">Robert Smith from the BBC archive, including a 2004 John Peel show and an exclusive interview with Matt Everitt ahead of his 2018 Meltdown Festival.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261208010000 +0000" stop="20261208030000 +0000">
     <title lang="en">The Cure at the BBC</title>
@@ -45225,7 +45224,7 @@
     <desc lang="en">Lauren Mayberry of Chvrches shares her Ultimate Cure Playlist, with a decent helping of hits and some deeper cuts thrown in too.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261208050000 +0000" stop="20261208070000 +0000">
-    <title lang="en">Chris Hawkins</title>
+    <title lang="en">Emily Pilbeam</title>
     <desc lang="en">Emily Pilbeam sits in with the biggest tunes to start the day, plus there's your chance to vote on a Lost Love.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261208070000 +0000" stop="20261208100000 +0000">
@@ -45237,7 +45236,7 @@
     <desc lang="en">Lauren gives you the finest blend of fantastic music for your Tuesday morning.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261208130000 +0000" stop="20261208160000 +0000">
-    <title lang="en">Craig Charles</title>
+    <title lang="en">Chris Hawkins</title>
     <desc lang="en">Don't worry, Chris Hawkins is keeping the tunes coming all afternoon... As well as taking a moment to unwind in the Zen Den with two chill-out tracks.</desc>
   </programme>
   <programme channel="BBCR6M.uk" start="20261208160000 +0000" stop="20261208190000 +0000">
@@ -47455,6 +47454,7 @@
   <programme channel="BBCRadioBristol.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -47649,6 +47649,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -47732,6 +47733,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261208180000 +0000" stop="20261208220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261208220000 +0000" stop="20261209010000 +0000">
     <title lang="en">The Late Show</title>
@@ -47812,6 +47814,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261211180000 +0000" stop="20261211190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261211190000 +0000" stop="20261211220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -47840,6 +47843,7 @@
   <programme channel="BBCRadioCornwall.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -49039,6 +49043,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -49066,6 +49071,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261206140000 +0000" stop="20261206170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261206170000 +0000" stop="20261206180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -49127,6 +49133,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261208190000 +0000" stop="20261208220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261208220000 +0000" stop="20261209010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50291,6 +50298,7 @@
   <programme channel="BBCRadioGloucestershire.uk" start="20261205150000 +0000" stop="20261205170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title lang="en">Extra Time</title>
@@ -51115,6 +51123,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261207180000 +0000" stop="20261207190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261207190000 +0000" stop="20261207220000 +0000">
     <title lang="en">Raees Khan</title>
@@ -51142,6 +51151,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261208180000 +0000" stop="20261208190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261208190000 +0000" stop="20261208220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -51169,6 +51179,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261209190000 +0000" stop="20261209220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -51196,6 +51207,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261210180000 +0000" stop="20261210190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261210190000 +0000" stop="20261210200000 +0000">
     <title lang="en">Upload</title>
@@ -51226,6 +51238,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261211180000 +0000" stop="20261211200000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261211200000 +0000" stop="20261211220000 +0000">
     <title lang="en">Rachel Teate</title>
@@ -51247,7 +51260,7 @@
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261205100000 +0000" stop="20261205140000 +0000">
     <title lang="en">Saturday Daytimes on BBC Radio...</title>
-    <desc lang="en">...Leeds. The latest on big events, great stories and all the music you love.</desc>
+    <desc lang="en">...Leeds. Ian McMillan on The Archers, plus running in wellies and TV tips.</desc>
     <icon src="http://img.freeviewplay.net/eec78f633dcdc8e05007f2d3a10c0b036?w=800"/>
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261205140000 +0000" stop="20261205150000 +0000">
@@ -51292,7 +51305,7 @@
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261206100000 +0000" stop="20261206140000 +0000">
     <title lang="en">Sunday Daytimes</title>
-    <desc lang="en">Fun, updates and entertainment to brighten up your Sunday daytimes.</desc>
+    <desc lang="en">Filmmaker Sam Teale, Ilkley's best bench and your running memories.</desc>
     <icon src="http://img.freeviewplay.net/eaf8fdcc6baeb2d4c84867d74fb8d5c29?w=800"/>
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261206140000 +0000" stop="20261206180000 +0000">
@@ -51528,6 +51541,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261205150000 +0000" stop="20261205170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport: Post-match</title>
@@ -52810,6 +52824,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261205140000 +0000" stop="20261205170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title lang="en">Canary Call</title>
@@ -52900,6 +52915,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261208190000 +0000" stop="20261208220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261208220000 +0000" stop="20261208223000 +0000">
     <title lang="en">Canary Call</title>
@@ -53008,6 +53024,7 @@
   <programme channel="BBCRadioNorthampton.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -53978,6 +53995,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261205150000 +0000" stop="20261205170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title lang="en">The Verdict</title>
@@ -54623,6 +54641,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261205150000 +0000" stop="20261205170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
     <title lang="en">5-0-5</title>
@@ -54789,6 +54808,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261211180000 +0000" stop="20261211190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261211190000 +0000" stop="20261211220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -54817,6 +54837,7 @@
   <programme channel="BBCRadioYork.uk" start="20261205140000 +0000" stop="20261205180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261205180000 +0000" stop="20261205200000 +0000">
     <title lang="en">Upload</title>
@@ -54871,6 +54892,7 @@
   <programme channel="BBCRadioYork.uk" start="20261207180000 +0000" stop="20261207190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261207190000 +0000" stop="20261207220000 +0000">
     <title lang="en">Arzu Dutta</title>
@@ -54899,10 +54921,12 @@
   <programme channel="BBCRadioYork.uk" start="20261208180000 +0000" stop="20261208190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261208190000 +0000" stop="20261208220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261208220000 +0000" stop="20261209010000 +0000">
     <title lang="en">The Late Show</title>
@@ -54927,6 +54951,7 @@
   <programme channel="BBCRadioYork.uk" start="20261209180000 +0000" stop="20261209190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261209190000 +0000" stop="20261209220000 +0000">
     <title lang="en">John Kane's Northern Soul</title>
@@ -54987,6 +55012,7 @@
   <programme channel="BBCRadioYork.uk" start="20261211180000 +0000" stop="20261211190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdz1b.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261211190000 +0000" stop="20261211220000 +0000">
     <title lang="en">Sile Sibanda</title>
@@ -56648,11 +56674,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/f78ebd14-48e5-410b-8e23-11d47eb2633a/cover"/>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261205163000 +0000" stop="20261205170000 +0000">
-    <title lang="en">Flog It!</title>
-    <desc lang="en">50/60. Antiques series. Paul Martin and the team take over Stockport Town Hall. Paul and experts Mark Stacey and Philip Serrell pick out a selection of their favourite objects.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/98da2ad6-5ac3-408f-8b50-0a257038ff19/cover"/>
-    <episode-num system="xmltv_ns">10.49.0</episode-num>
-    <episode-num system="onscreen">S11E50</episode-num>
+    <title lang="en">Snooker: UK Championship 2026</title>
+    <desc lang="en">Live coverage from day 8 of the 2026 UK Snooker Championship.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/66e11c9c-ccc0-4e9e-8e49-d84d04323a5e/cover"/>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261205170000 +0000" stop="20261205193000 +0000">
     <title lang="en">MOTD Live: Dover Athletic v Leicester City</title>
@@ -57703,11 +57727,9 @@
     <icon src="https://images.metadata.sky.com/pd-image/f78ebd14-48e5-410b-8e23-11d47eb2633a/cover"/>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261205163000 +0000" stop="20261205170000 +0000">
-    <title lang="en">Flog It!</title>
-    <desc lang="en">50/60. Antiques series. Paul Martin and the team take over Stockport Town Hall. Paul and experts Mark Stacey and Philip Serrell pick out a selection of their favourite objects.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/98da2ad6-5ac3-408f-8b50-0a257038ff19/cover"/>
-    <episode-num system="xmltv_ns">10.49.0</episode-num>
-    <episode-num system="onscreen">S11E50</episode-num>
+    <title lang="en">Snooker: UK Championship 2026</title>
+    <desc lang="en">Live coverage from day 8 of the 2026 UK Snooker Championship.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/66e11c9c-ccc0-4e9e-8e49-d84d04323a5e/cover"/>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261205170000 +0000" stop="20261205193000 +0000">
     <title lang="en">MOTD Live: Dover Athletic v Leicester City</title>
@@ -58778,7 +58800,12 @@
     <desc lang="en">Live coverage from day 8 of the 2026 UK Snooker Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8ba336b6-02fc-4cdc-bb8b-db82ca2b951a/cover"/>
   </programme>
-  <programme channel="BBCTwoWales.uk" start="20261205163000 +0000" stop="20261205171500 +0000">
+  <programme channel="BBCTwoWales.uk" start="20261205163000 +0000" stop="20261205170000 +0000">
+    <title lang="en">Snooker: UK Championship 2026</title>
+    <desc lang="en">Live coverage from day 8 of the 2026 UK Snooker Championship.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/66e11c9c-ccc0-4e9e-8e49-d84d04323a5e/cover"/>
+  </programme>
+  <programme channel="BBCTwoWales.uk" start="20261205170000 +0000" stop="20261205171500 +0000">
     <title lang="en">Final Score</title>
     <desc lang="en">Jason Mohammad and guests bring you all the goals, latest drama, analysis, reaction and interviews.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f78ebd14-48e5-410b-8e23-11d47eb2633a/cover"/>
@@ -59808,7 +59835,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261205080600 +0000" stop="20261205090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">A former US army officer convicted of killing thirteen people at Fort Hood military base has made a last-minute bid to halt his execution.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261205090000 +0000" stop="20261205090600 +0000">
     <title lang="en">BBC News</title>
@@ -59864,7 +59891,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261205130600 +0000" stop="20261205140000 +0000">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">A major security operation in Pakistan to rescue hostages after a copper-gold mine was attacked by militants.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261205140000 +0000" stop="20261205140600 +0000">
     <title lang="en">BBC News</title>
@@ -61794,10 +61821,6 @@
     <title lang="en">Heart and Soul</title>
     <desc lang="en">The extraordinary story of a man who refused life's limits.</desc>
   </programme>
-  <programme channel="BFBSRadio.uk" start="20261204190000 +0000" stop="20261204230000 +0000">
-    <title lang="en">BFBS Beats</title>
-    <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
-  </programme>
   <programme channel="BFBSRadio.uk" start="20261204230000 +0000" stop="20261205000000 +0000">
     <title lang="en">BFBS Beats</title>
     <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
@@ -62049,10 +62072,6 @@
   <programme channel="BFBSRadio.uk" start="20261211230000 +0000" stop="20261212000000 +0000">
     <title lang="en">BFBS Beats</title>
     <desc lang="en">Get your weekend well and truly underway with a playlist that is guaranteed to get you dancing!</desc>
-  </programme>
-  <programme channel="BestDirect.uk" start="20261204180000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Best Direct Evening Offers</title>
-    <desc lang="en">From fitness equipment to household gadgets, Best Direct has something for everyone at amazing prices! Call 0871 222 2007 (calls cost 10p per minute from BT landlines) or visit www.bestdirect.co.uk</desc>
   </programme>
   <programme channel="BestDirect.uk" start="20261205000000 +0000" stop="20261205050000 +0000">
     <title lang="en">Best Direct Night-Time Offers</title>
@@ -64663,9 +64682,6 @@
     <desc lang="en">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9e9f7a30-e27d-49d8-ad14-feb15651a716/cover"/>
   </programme>
-  <programme channel="CBBC.uk" start="20261204185800 +0000" stop="20261205005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme channel="CBBC.uk" start="20261205005800 +0000" stop="20261205052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -66918,9 +66934,6 @@
   </programme>
   <programme channel="CBBC.uk" start="20261211185800 +0000" stop="20261212005800 +0000">
     <title lang="en">.programmes start at 7.00am</title>
-  </programme>
-  <programme channel="CBeebies.uk" start="20261204185800 +0000" stop="20261205005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme channel="CBeebies.uk" start="20261205005800 +0000" stop="20261205052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -70453,7 +70466,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261205000004 +0000" stop="20261205010002 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 04/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
     <icon src="http://img.freeviewplay.net/e12f6304bd49af4d5e32872a83cdcf0c4?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261205010002 +0000" stop="20261205020001 +0000">
@@ -70478,7 +70491,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261205060003 +0000" stop="20261205070003 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 04/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
     <icon src="http://img.freeviewplay.net/e12f6304bd49af4d5e32872a83cdcf0c4?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261205070003 +0000" stop="20261205080000 +0000">
@@ -70503,7 +70516,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261205120004 +0000" stop="20261205130002 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 04/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
     <icon src="http://img.freeviewplay.net/e12f6304bd49af4d5e32872a83cdcf0c4?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261205130002 +0000" stop="20261205140001 +0000">
@@ -70528,7 +70541,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261205180003 +0000" stop="20261205190003 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 04/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
     <icon src="http://img.freeviewplay.net/e12f6304bd49af4d5e32872a83cdcf0c4?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261205190003 +0000" stop="20261205200000 +0000">
@@ -71058,12 +71071,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210010003 +0000" stop="20261210020002 +0000">
     <title lang="en">Rewilding Sharks</title>
-    <desc lang="en">Leopard sharks once roamed Raja Ampat, Indonesia, until commercial fishing nearly drove them extinct. Now, marine biologist Nesha Ichida leads a team to rewild them back into their native waters.</desc>
+    <desc lang="en">Myra, a baby leopard shark has only seven months to grow strong before she can be released. A global team rallies around her, making sure she has everything she needs to succeed. Will she make it?</desc>
     <icon src="http://img.freeviewplay.net/ed1d014f829d7b02666de2ada6a81157a?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210020002 +0000" stop="20261210030001 +0000">
     <title lang="en">Rewilding Sharks - The Final Return - 1/</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">As Myra's release nears, Nesha finds an advocate for her rewilding project: a local girl, Mesly. With the community's support, they try to safeguard the ocean, ensuring Myra's safe return to the wild.</desc>
     <icon src="http://img.freeviewplay.net/e3d9c0366be94031760c33b94afad3264?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210030001 +0000" stop="20261210040003 +0000">
@@ -71078,7 +71091,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210050004 +0000" stop="20261210060001 +0000">
     <title lang="en">Streets Made For Talking : Telok Ayer</title>
-    <desc lang="en">Streets Made For Talking is back! This time, a visual artist, two theatre performers and a musician walk into Telok Ayer... what will they find within these streets that's going to surprise them?</desc>
+    <desc lang="en">Is Telok Ayer all work and no play? Musician and lawyer Sam Padbidri works in the district and is on a quest to uncover what people enjoyed beyond the 9 to 5 in decades past.</desc>
     <icon src="http://img.freeviewplay.net/e5cf3ae2969a386ad71f1dac2c43df489?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210060001 +0000" stop="20261210070009 +0000">
@@ -71088,12 +71101,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210070009 +0000" stop="20261210080002 +0000">
     <title lang="en">Rewilding Sharks</title>
-    <desc lang="en">Leopard sharks once roamed Raja Ampat, Indonesia, until commercial fishing nearly drove them extinct. Now, marine biologist Nesha Ichida leads a team to rewild them back into their native waters.</desc>
+    <desc lang="en">Myra, a baby leopard shark has only seven months to grow strong before she can be released. A global team rallies around her, making sure she has everything she needs to succeed. Will she make it?</desc>
     <icon src="http://img.freeviewplay.net/ed1d014f829d7b02666de2ada6a81157a?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210080002 +0000" stop="20261210090004 +0000">
     <title lang="en">Rewilding Sharks - The Final Return - 1/</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">As Myra's release nears, Nesha finds an advocate for her rewilding project: a local girl, Mesly. With the community's support, they try to safeguard the ocean, ensuring Myra's safe return to the wild.</desc>
     <icon src="http://img.freeviewplay.net/e3d9c0366be94031760c33b94afad3264?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210090004 +0000" stop="20261210100000 +0000">
@@ -71108,7 +71121,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210110006 +0000" stop="20261210120004 +0000">
     <title lang="en">Streets Made For Talking : Telok Ayer</title>
-    <desc lang="en">Streets Made For Talking is back! This time, a visual artist, two theatre performers and a musician walk into Telok Ayer... what will they find within these streets that's going to surprise them?</desc>
+    <desc lang="en">Is Telok Ayer all work and no play? Musician and lawyer Sam Padbidri works in the district and is on a quest to uncover what people enjoyed beyond the 9 to 5 in decades past.</desc>
     <icon src="http://img.freeviewplay.net/e5cf3ae2969a386ad71f1dac2c43df489?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210120004 +0000" stop="20261210130003 +0000">
@@ -71118,12 +71131,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210130003 +0000" stop="20261210140002 +0000">
     <title lang="en">Rewilding Sharks</title>
-    <desc lang="en">Leopard sharks once roamed Raja Ampat, Indonesia, until commercial fishing nearly drove them extinct. Now, marine biologist Nesha Ichida leads a team to rewild them back into their native waters.</desc>
+    <desc lang="en">Myra, a baby leopard shark has only seven months to grow strong before she can be released. A global team rallies around her, making sure she has everything she needs to succeed. Will she make it?</desc>
     <icon src="http://img.freeviewplay.net/ed1d014f829d7b02666de2ada6a81157a?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210140002 +0000" stop="20261210150001 +0000">
     <title lang="en">Rewilding Sharks - The Final Return - 1/</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">As Myra's release nears, Nesha finds an advocate for her rewilding project: a local girl, Mesly. With the community's support, they try to safeguard the ocean, ensuring Myra's safe return to the wild.</desc>
     <icon src="http://img.freeviewplay.net/e3d9c0366be94031760c33b94afad3264?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210150001 +0000" stop="20261210160003 +0000">
@@ -71138,7 +71151,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210170004 +0000" stop="20261210180001 +0000">
     <title lang="en">Streets Made For Talking : Telok Ayer</title>
-    <desc lang="en">Streets Made For Talking is back! This time, a visual artist, two theatre performers and a musician walk into Telok Ayer... what will they find within these streets that's going to surprise them?</desc>
+    <desc lang="en">Is Telok Ayer all work and no play? Musician and lawyer Sam Padbidri works in the district and is on a quest to uncover what people enjoyed beyond the 9 to 5 in decades past.</desc>
     <icon src="http://img.freeviewplay.net/e5cf3ae2969a386ad71f1dac2c43df489?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210180001 +0000" stop="20261210190009 +0000">
@@ -71148,12 +71161,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261210190009 +0000" stop="20261210200002 +0000">
     <title lang="en">Rewilding Sharks</title>
-    <desc lang="en">Leopard sharks once roamed Raja Ampat, Indonesia, until commercial fishing nearly drove them extinct. Now, marine biologist Nesha Ichida leads a team to rewild them back into their native waters.</desc>
+    <desc lang="en">Myra, a baby leopard shark has only seven months to grow strong before she can be released. A global team rallies around her, making sure she has everything she needs to succeed. Will she make it?</desc>
     <icon src="http://img.freeviewplay.net/ed1d014f829d7b02666de2ada6a81157a?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210200002 +0000" stop="20261210210004 +0000">
     <title lang="en">Rewilding Sharks - The Final Return - 1/</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">As Myra's release nears, Nesha finds an advocate for her rewilding project: a local girl, Mesly. With the community's support, they try to safeguard the ocean, ensuring Myra's safe return to the wild.</desc>
     <icon src="http://img.freeviewplay.net/e3d9c0366be94031760c33b94afad3264?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261210210004 +0000" stop="20261210220000 +0000">
@@ -71161,10 +71174,15 @@
     <desc lang="en">In the Middle East, economic diversification has fueled talent migration. Millions of Asians work in the gulf, mostly in young industries that offer new opportunities for the oil-rich region.</desc>
     <icon src="http://img.freeviewplay.net/ee9e5d379048a7265bb99c5ef2bd34b51?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261210220000 +0000" stop="20261211000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261210220000 +0000" stop="20261210230006 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Thu 10/12/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e367af57da17944c00efe0e13091d94a2?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261210230006 +0000" stop="20261211000005 +0000">
+    <title lang="en">Let Me Tell You A Story</title>
+    <desc lang="en">These are the stories of the last surviving historians among us. Hear the vivid memories of a time gone by, told by a generation who grew up in a completely different Singapore nearly 100 years ago.</desc>
+    <icon src="http://img.freeviewplay.net/eb9129681319ee9f4d6d2b9c37a963aeb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261211000005 +0000" stop="20261211010000 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Thu 10/12/2026</title>
@@ -73440,11 +73458,16 @@
     <icon src="https://images.metadata.sky.com/pd-image/a666b07d-9053-40e4-8763-5dcc31e68c04/cover"/>
     <premiere/>
   </programme>
-  <programme channel="CNNInternational.uk" start="20261207170000 +0000" stop="20261207180000 +0000">
+  <programme channel="CNNInternational.uk" start="20261207170000 +0000" stop="20261207174500 +0000">
     <title lang="en">One World</title>
     <desc lang="en">Monday, December 7, 2026 12pm ET. Zain Asher and Bianna Golodryga cover the top global and national issues of the day.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/31228f16-ab41-459f-bf08-0d3797815135/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7a5daf3b-4590-4106-8805-f30c2241990f/cover"/>
     <premiere/>
+  </programme>
+  <programme channel="CNNInternational.uk" start="20261207174500 +0000" stop="20261207180000 +0000">
+    <title lang="en">Marketplace Africa</title>
+    <desc lang="en">South Africa's EV Infrastructure; Rita Kavashe. In South Africa, the next EV opportunity may not be the car, it may be the charger; Isuzu East Africa's strategy for growth.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/13c9b947-8401-4984-83b6-15d0754fc322/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261207180000 +0000" stop="20261207190000 +0000">
     <title lang="en">Amanpour</title>
@@ -101312,25 +101335,25 @@
     <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2920c80b-a50c-428f-a910-7615cf5acef7/cover"/>
   </programme>
-  <programme channel="DMNewsEnglish.uk" start="20261205161500 +0000" stop="20261205164500 +0000">
-    <title lang="en">The Social Voice</title>
-    <desc lang="en">The Social Voice explores key social issues, raising awareness and giving a voice to the matters affecting our communities.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/4d4b3593-c77e-4c5f-9669-fa6c712896e1/cover"/>
-  </programme>
-  <programme channel="DMNewsEnglish.uk" start="20261205164500 +0000" stop="20261205170000 +0000">
+  <programme channel="DMNewsEnglish.uk" start="20261205161500 +0000" stop="20261205170000 +0000">
     <title lang="en">News at 4</title>
     <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2cd5873a-8dc2-4f32-b87b-4a35c0689b7f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/73c3aba1-7881-431e-bd1d-c9f7250bef46/cover"/>
   </programme>
   <programme channel="DMNewsEnglish.uk" start="20261205170000 +0000" stop="20261205171500 +0000">
     <title lang="en">News at 5</title>
     <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9ea41c9a-a9a7-42ec-a23a-a4eaec6c1d81/cover"/>
   </programme>
-  <programme channel="DMNewsEnglish.uk" start="20261205171500 +0000" stop="20261205180000 +0000">
-    <title lang="en">Let's Travel to Pakistan</title>
-    <desc lang="en">Explores Pakistan's stunning landscapes, rich heritage and vibrant culture, showcasing the beauty, diversity and warmth of the country as a remarkable tourism destination.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b704334-fb49-4d32-b160-a287252fab89/cover"/>
+  <programme channel="DMNewsEnglish.uk" start="20261205171500 +0000" stop="20261205173000 +0000">
+    <title lang="en">The Social Voice</title>
+    <desc lang="en">The Social Voice explores key social issues, raising awareness and giving a voice to the matters affecting our communities.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c7375374-3b6c-4321-9d1d-804d45932e44/cover"/>
+  </programme>
+  <programme channel="DMNewsEnglish.uk" start="20261205173000 +0000" stop="20261205180000 +0000">
+    <title lang="en">News at 5</title>
+    <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c33f106e-991a-453e-96be-536027055019/cover"/>
   </programme>
   <programme channel="DMNewsEnglish.uk" start="20261205180000 +0000" stop="20261205181500 +0000">
     <title lang="en">News at 6</title>
@@ -134581,10 +134604,6 @@
     <title lang="en">Non Stop 80s In The Evening</title>
     <desc lang="en">A whole load of huge 80s classics back to back, what a great way to end your day!</desc>
   </programme>
-  <programme channel="Heart90s.uk" start="20261204190000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Non-Stop 90s</title>
-    <desc lang="en">Sounding as good as they did in the 90s with all your favourite hits from the decade that brought us Britney, Christina Aguilera, Take That and Destiny's Child.</desc>
-  </programme>
   <programme channel="Heart90s.uk" start="20261205000000 +0000" stop="20261205040000 +0000">
     <title lang="en">Non-Stop 90s</title>
     <desc lang="en">90s Feel Good... 24/7! Love Britney, Backstreet Boys and other pop icons? You're in the right place!</desc>
@@ -134752,10 +134771,6 @@
   <programme channel="Heart90s.uk" start="20261211190000 +0000" stop="20261212000000 +0000">
     <title lang="en">Non-Stop 90s</title>
     <desc lang="en">Sounding as good as they did in the 90s with all your favourite hits from the decade that brought us Britney, Christina Aguilera, Take That and Destiny's Child.</desc>
-  </programme>
-  <programme channel="HeartDance.uk" start="20261204190000 +0000" stop="20261204230000 +0000">
-    <title lang="en">Club Classics</title>
-    <desc lang="en">Join Toby for four hours of the biggest Club Classics NON-STOP!</desc>
   </programme>
   <programme channel="HeartDance.uk" start="20261204230000 +0000" stop="20261205010000 +0000">
     <title lang="en">Heart Dance</title>
@@ -135012,10 +135027,6 @@
   <programme channel="HeartDance.uk" start="20261211230000 +0000" stop="20261212010000 +0000">
     <title lang="en">Heart Dance</title>
     <desc lang="en">This is Heart Dance playing the best non-stop Club Classics.</desc>
-  </programme>
-  <programme channel="HeartRadio.uk" start="20261204190000 +0000" stop="20261204230000 +0000">
-    <title lang="en">Club Classics</title>
-    <desc lang="en">Join Toby for four hours of the biggest Club Classics NON-STOP!</desc>
   </programme>
   <programme channel="HeartRadio.uk" start="20261204230000 +0000" stop="20261205010000 +0000">
     <title lang="en">Jojo Silva</title>
@@ -138860,12 +138871,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Anglia.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1Anglia.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/cd84e3f2-2b8d-4215-9bfd-c8d57543c9a4/cover"/>
   </programme>
-  <programme channel="ITV1Anglia.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1Anglia.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -139884,12 +139895,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1AngliaWest.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1AngliaWest.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0209913a-fe96-489c-a5a4-b14dc97d152e/cover"/>
   </programme>
-  <programme channel="ITV1AngliaWest.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1AngliaWest.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -140908,12 +140919,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Border.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1Border.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6d3e5013-cf77-4985-ad2a-316e6387c759/cover"/>
   </programme>
-  <programme channel="ITV1Border.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1Border.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -141932,12 +141943,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1CentralE.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1CentralE.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/802379e1-5b13-47e5-ac72-17673d566b00/cover"/>
   </programme>
-  <programme channel="ITV1CentralE.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1CentralE.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -142956,12 +142967,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1CentralW.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1CentralW.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/db248de8-ade5-4ff8-8556-d44da73ff60f/cover"/>
   </programme>
-  <programme channel="ITV1CentralW.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1CentralW.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -143906,7 +143917,7 @@
   <programme channel="ITV1Granada.uk" start="20261205124500 +0000" stop="20261205155500 +0000">
     <title lang="en">ITV Racing: Live from Sandown</title>
     <desc lang="en">Ed Chamberlin presents live racing from Sandown and Aintree. Today's feature is the Tingle Creek Chase at Sandown.</desc>
-    <icon src="https://img.freeviewplay.tv/ee7d60651184d6a7509995414799998d3?w=800"/>
+    <icon src="https://img.freeviewplay.tv/pd45fc1536094ce5a1d9455b0c470be9d?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261205155500 +0000" stop="20261205170000 +0000">
     <title lang="en">The Chase Celebrity Special</title>
@@ -144780,12 +144791,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1London.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1London.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2c4d5bd7-10e0-4ae9-b1a9-09b2ff670c6b/cover"/>
   </programme>
-  <programme channel="ITV1London.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1London.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -145804,12 +145815,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1MeridianE.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1MeridianE.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3df031d-ef08-44a6-ba45-804e79158a87/cover"/>
   </programme>
-  <programme channel="ITV1MeridianE.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1MeridianE.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -146828,12 +146839,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1MeridianN.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1MeridianN.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/42551789-be08-479e-b9d8-d32dbb1e7a7a/cover"/>
   </programme>
-  <programme channel="ITV1MeridianN.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1MeridianN.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -147852,12 +147863,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1MeridianS.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1MeridianS.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2c16b757-98ef-4cd8-8593-1f2d9c5970c6/cover"/>
   </programme>
-  <programme channel="ITV1MeridianS.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1MeridianS.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -148876,12 +148887,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1North.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1North.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/71a557d1-f728-43df-9ddc-f181a3d33701/cover"/>
   </programme>
-  <programme channel="ITV1North.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1North.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -149908,12 +149919,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Plus1Granada.uk" start="20261205234500 +0000" stop="20261206000000 +0000">
+  <programme channel="ITV1Plus1Granada.uk" start="20261205234500 +0000" stop="20261206000500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9c5445e1-a9b0-426b-b83b-9614038084ca/cover"/>
   </programme>
-  <programme channel="ITV1Plus1Granada.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="ITV1Plus1Granada.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -150935,12 +150946,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Plus1London.uk" start="20261205234500 +0000" stop="20261206000000 +0000">
+  <programme channel="ITV1Plus1London.uk" start="20261205234500 +0000" stop="20261206000500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7f4cc00-c1a3-45af-97f8-fdb6b162c114/cover"/>
   </programme>
-  <programme channel="ITV1Plus1London.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="ITV1Plus1London.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -151962,12 +151973,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Plus1Meridian.uk" start="20261205234500 +0000" stop="20261206000000 +0000">
+  <programme channel="ITV1Plus1Meridian.uk" start="20261205234500 +0000" stop="20261206000500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2469c3ec-01db-42ec-9282-5b6987404856/cover"/>
   </programme>
-  <programme channel="ITV1Plus1Meridian.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="ITV1Plus1Meridian.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -152989,12 +153000,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Plus1Midlands.uk" start="20261205234500 +0000" stop="20261206000000 +0000">
+  <programme channel="ITV1Plus1Midlands.uk" start="20261205234500 +0000" stop="20261206000500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9def10fb-f879-450a-878a-0c1f14eac758/cover"/>
   </programme>
-  <programme channel="ITV1Plus1Midlands.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="ITV1Plus1Midlands.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -154008,12 +154019,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1TyneTees.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1TyneTees.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d9e4361b-802b-4fdf-83ca-554ade3c25d3/cover"/>
   </programme>
-  <programme channel="ITV1TyneTees.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1TyneTees.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -155032,12 +155043,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1Wales.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1Wales.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/93902351-422c-44b0-b8cf-5dbaf163c3b3/cover"/>
   </programme>
-  <programme channel="ITV1Wales.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1Wales.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -156056,12 +156067,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1West.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1West.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8dd2d239-975f-43a3-b900-64364758c402/cover"/>
   </programme>
-  <programme channel="ITV1West.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1West.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -157080,12 +157091,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1WestCountry.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1WestCountry.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/97fb597d-f200-4f18-8051-fa7ab4b2ce08/cover"/>
   </programme>
-  <programme channel="ITV1WestCountry.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1WestCountry.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -158104,12 +158115,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1YorkshireEast.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1YorkshireEast.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/edb4acb7-eb0b-4cba-9171-14fb447e8dbc/cover"/>
   </programme>
-  <programme channel="ITV1YorkshireEast.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1YorkshireEast.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -159128,12 +159139,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="ITV1YorkshireWest.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="ITV1YorkshireWest.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/78c6fca4-ed33-44fa-a9a8-99ff2957f77c/cover"/>
   </programme>
-  <programme channel="ITV1YorkshireWest.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="ITV1YorkshireWest.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
@@ -168859,10 +168870,6 @@
   <programme channel="JewelleryMaker.uk" start="20261211220000 +0000" stop="20261212000000 +0000">
     <title lang="en">Jewellery Maker Repeats</title>
     <desc lang="en">Jewellery Maker Repeats.</desc>
-  </programme>
-  <programme channel="LBCNews.uk" start="20261204190000 +0000" stop="20261204230000 +0000">
-    <title lang="en">Andrew Peach</title>
-    <desc lang="en">Where the news never stops. Andrew Peach has the latest from LBC News reporters across the UK and around the world.</desc>
   </programme>
   <programme channel="LBCNews.uk" start="20261204230000 +0000" stop="20261205030000 +0000">
     <title lang="en">Non-stop News</title>
@@ -202586,10 +202593,6 @@
     <desc lang="en">A troubled guy but a gifted dancer attracts the attention of a talented ballerina at a Maryland school.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9a73af63-702f-4e3f-baf8-822e8e494817/cover"/>
   </programme>
-  <programme channel="RTEKidsJr.ie" start="20261204190000 +0000" stop="20261205000000 +0000">
-    <title lang="en">Programmes Start at 07:00</title>
-    <desc lang="en">Programmes Start at 07:00.</desc>
-  </programme>
   <programme channel="RTEKidsJr.ie" start="20261205000000 +0000" stop="20261205070000 +0000">
     <title lang="en">Programmes Start at 07:00</title>
     <desc lang="en">Programmes Start at 07:00.</desc>
@@ -210869,10 +210872,6 @@
     <title lang="en">An Taobh Tuathail</title>
     <desc lang="en">Ceol nua éagsúil do chách, á chur i láthair ag Cian Ó Cíobháin.</desc>
   </programme>
-  <programme channel="RadioX.uk" start="20261204190000 +0000" stop="20261204230000 +0000">
-    <title lang="en">Indie Night</title>
-    <desc lang="en">Rich Wolfenden plays non-stop rock 'n' roll floor-fillers | @RadioX</desc>
-  </programme>
   <programme channel="RadioX.uk" start="20261204230000 +0000" stop="20261205020000 +0000">
     <title lang="en">X-Posure with John Kennedy</title>
     <desc lang="en">Radio X's guru of new music brings you the essential tracks you need to hear, with sessions, interviews and more.</desc>
@@ -218494,16 +218493,16 @@
     <desc lang="en">Chizzy Akudolu hosts the panel show, with Judi Love, Laura Smyth, Kevin 'KG' Garry and Daman Bamrah joining captains Richard Blackwood and Eddie Kadi to battle it out over four rounds</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9e656479-972b-556c-83c3-672d2f46c626.jpg"/>
   </programme>
-  <programme channel="STVCentral.uk" start="20261205224500 +0000" stop="20261205225900 +0000">
+  <programme channel="STVCentral.uk" start="20261205224500 +0000" stop="20261205230400 +0000">
     <title lang="en">ITV News and Weather</title>
     <desc lang="en">Round-up of the latest headlines</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a96dae2d-b1e4-5f16-a40c-6c4d090c5482.jpg"/>
   </programme>
-  <programme channel="STVCentral.uk" start="20261205225900 +0000" stop="20261205230000 +0000">
+  <programme channel="STVCentral.uk" start="20261205230400 +0000" stop="20261205230500 +0000">
     <title lang="en">STV Weather Central</title>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
   </programme>
-  <programme channel="STVCentral.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="STVCentral.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Bolton Wanderers v Blackburn Rovers at Toughsheet Community Stadium, Watford v Millwall at Vicarage Road and Charlton Athletic v Birmingham City at The Valley in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4921a562-7d18-57a8-a776-63caa0a7678b.jpg"/>
@@ -219345,16 +219344,16 @@
     <desc lang="en">Chizzy Akudolu hosts the panel show, with Judi Love, Laura Smyth, Kevin 'KG' Garry and Daman Bamrah joining captains Richard Blackwood and Eddie Kadi to battle it out over four rounds</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9e656479-972b-556c-83c3-672d2f46c626.jpg"/>
   </programme>
-  <programme channel="STVCentralPlus1.uk" start="20261205234500 +0000" stop="20261205235900 +0000">
+  <programme channel="STVCentralPlus1.uk" start="20261205234500 +0000" stop="20261206000400 +0000">
     <title lang="en">ITV News and Weather</title>
     <desc lang="en">Round-up of the latest headlines</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a96dae2d-b1e4-5f16-a40c-6c4d090c5482.jpg"/>
   </programme>
-  <programme channel="STVCentralPlus1.uk" start="20261205235900 +0000" stop="20261206000000 +0000">
+  <programme channel="STVCentralPlus1.uk" start="20261206000400 +0000" stop="20261206000500 +0000">
     <title lang="en">STV Weather Central</title>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/c9b1f194-3bf1-59cd-9508-c604a0ff3637.jpg"/>
   </programme>
-  <programme channel="STVCentralPlus1.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="STVCentralPlus1.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Bolton Wanderers v Blackburn Rovers at Toughsheet Community Stadium, Watford v Millwall at Vicarage Road and Charlton Athletic v Birmingham City at The Valley in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4921a562-7d18-57a8-a776-63caa0a7678b.jpg"/>
@@ -220182,16 +220181,16 @@
     <desc lang="en">Chizzy Akudolu hosts the panel show, with Judi Love, Laura Smyth, Kevin 'KG' Garry and Daman Bamrah joining captains Richard Blackwood and Eddie Kadi to battle it out over four rounds</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9e656479-972b-556c-83c3-672d2f46c626.jpg"/>
   </programme>
-  <programme channel="STVNorth.uk" start="20261205224500 +0000" stop="20261205225900 +0000">
+  <programme channel="STVNorth.uk" start="20261205224500 +0000" stop="20261205230400 +0000">
     <title lang="en">ITV News and Weather</title>
     <desc lang="en">Round-up of the latest headlines</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a96dae2d-b1e4-5f16-a40c-6c4d090c5482.jpg"/>
   </programme>
-  <programme channel="STVNorth.uk" start="20261205225900 +0000" stop="20261205230000 +0000">
+  <programme channel="STVNorth.uk" start="20261205230400 +0000" stop="20261205230500 +0000">
     <title lang="en">STV Weather North</title>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/cdfdc5f1-4c91-5d95-822a-2fc9765c43f9.jpg"/>
   </programme>
-  <programme channel="STVNorth.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="STVNorth.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Bolton Wanderers v Blackburn Rovers at Toughsheet Community Stadium, Watford v Millwall at Vicarage Road and Charlton Athletic v Birmingham City at The Valley in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4921a562-7d18-57a8-a776-63caa0a7678b.jpg"/>
@@ -221033,16 +221032,16 @@
     <desc lang="en">Chizzy Akudolu hosts the panel show, with Judi Love, Laura Smyth, Kevin 'KG' Garry and Daman Bamrah joining captains Richard Blackwood and Eddie Kadi to battle it out over four rounds</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/9e656479-972b-556c-83c3-672d2f46c626.jpg"/>
   </programme>
-  <programme channel="STVNorthPlus1.uk" start="20261205234500 +0000" stop="20261205235900 +0000">
+  <programme channel="STVNorthPlus1.uk" start="20261205234500 +0000" stop="20261206000400 +0000">
     <title lang="en">ITV News and Weather</title>
     <desc lang="en">Round-up of the latest headlines</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/a96dae2d-b1e4-5f16-a40c-6c4d090c5482.jpg"/>
   </programme>
-  <programme channel="STVNorthPlus1.uk" start="20261205235900 +0000" stop="20261206000000 +0000">
+  <programme channel="STVNorthPlus1.uk" start="20261206000400 +0000" stop="20261206000500 +0000">
     <title lang="en">STV Weather North</title>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/cdfdc5f1-4c91-5d95-822a-2fc9765c43f9.jpg"/>
   </programme>
-  <programme channel="STVNorthPlus1.uk" start="20261206000000 +0000" stop="20261206010500 +0000">
+  <programme channel="STVNorthPlus1.uk" start="20261206000500 +0000" stop="20261206010500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the latest matches, including Bolton Wanderers v Blackburn Rovers at Toughsheet Community Stadium, Watford v Millwall at Vicarage Road and Charlton Athletic v Birmingham City at The Valley in the Championship</desc>
     <icon src="https://images.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/4921a562-7d18-57a8-a776-63caa0a7678b.jpg"/>
@@ -234370,60 +234369,60 @@
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205100000 +0000" stop="20261205110000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
+    <title lang="en">Christmas is Coming with with Cris &amp; Vikram</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205110000 +0000" stop="20261205120000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
+    <title lang="en">Christmas is Coming with with Cris &amp; Vikram</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205120000 +0000" stop="20261205130000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
+    <title lang="en">Christmas is Coming with with Cris &amp; Vikram</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205130000 +0000" stop="20261205140000 +0000">
-    <title lang="en">Christmas is Coming with with Cris</title>
+    <title lang="en">Christmas is Coming with with Cris &amp; Vikram</title>
     <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205140000 +0000" stop="20261205150000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Stacey &amp; Anshu</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205150000 +0000" stop="20261205160000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Stacey &amp; Anshu</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205160000 +0000" stop="20261205170000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Stacey &amp; Anshu</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205170000 +0000" stop="20261205180000 +0000">
-    <title lang="en">Christmas is Coming with with Stacey &amp; Anshu</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Stacey &amp; Anshu</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205180000 +0000" stop="20261205190000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Alexandria &amp; Steve</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205190000 +0000" stop="20261205200000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Tanzanite Collection  with with Alexandria &amp; Steve</title>
+    <desc lang="en">A resplendent display of ethereal and truly singular Tanzanite jewels.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205200000 +0000" stop="20261205210000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Turkizite Collection with Alexandria &amp; Steve</title>
+    <desc lang="en">A gemstone like no other! Discover the enchanting beauty of Turkizite in stunning designs to treasure forever.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205210000 +0000" stop="20261205220000 +0000">
-    <title lang="en">Christmas is Coming with with Alexandria &amp; Tony</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Turkizite Collection with Alexandria &amp; Steve</title>
+    <desc lang="en">A gemstone like no other! Discover the enchanting beauty of Turkizite in stunning designs to treasure forever.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205220000 +0000" stop="20261205230000 +0000">
-    <title lang="en">Christmas is Coming with with Andrew &amp; Steve</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Turkizite Collection with Andrew</title>
+    <desc lang="en">A gemstone like no other! Discover the enchanting beauty of Turkizite in stunning designs to treasure forever.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261205230000 +0000" stop="20261206000000 +0000">
-    <title lang="en">Christmas is Coming with with Andrew &amp; Steve</title>
-    <desc lang="en">We're here with your go-to Christmas countdown, packed with a treasure trove of gift ideas to ensure everyone on your list gets something they'll absolutely love.</desc>
+    <title lang="en">Turkizite Collection with Andrew</title>
+    <desc lang="en">A gemstone like no other! Discover the enchanting beauty of Turkizite in stunning designs to treasure forever.</desc>
   </programme>
   <programme channel="TJC.uk" start="20261206000000 +0000" stop="20261206010000 +0000">
     <title lang="en">Christmas is Coming with with Andrew &amp; Steve</title>
@@ -269903,12 +269902,12 @@
     <episode-num system="xmltv_ns">6.3.0</episode-num>
     <episode-num system="onscreen">S7E4</episode-num>
   </programme>
-  <programme channel="UTV.uk" start="20261205224500 +0000" stop="20261205230000 +0000">
+  <programme channel="UTV.uk" start="20261205224500 +0000" stop="20261205230500 +0000">
     <title lang="en">ITV News</title>
     <desc lang="en">National and international news with reports and analysis from ITV's Correspondents in the UK and around the world as well as the latest major sports results.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bc60372d-e100-4eb3-b375-f70a3a3c0f24/cover"/>
   </programme>
-  <programme channel="UTV.uk" start="20261205230000 +0000" stop="20261206000500 +0000">
+  <programme channel="UTV.uk" start="20261205230500 +0000" stop="20261206000500 +0000">
     <title lang="en">English Football League Highlights</title>
     <desc lang="en">Action from the day's games across the Football League, including Bolton v Blackburn, Watford v Millwall, Charlton v Birmingham and Norwich v Wrexham in the Championship.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b32c3c5-46db-4ebb-bd6f-6e0dd90cc16d/cover"/>
