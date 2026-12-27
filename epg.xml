@@ -2161,8 +2161,6 @@
     <desc lang="en">Dwayne is turned into a tracker dog to help his uncle to catch the Smurfs - he's been promised a Snap. Thanks to his flair, he even finds the Smurf village!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/111bb5eb-6f5f-426e-a069-668ec3ab6c9d/cover"/>
     <premiere/>
-    <episode-num system="xmltv_ns">3.4.0</episode-num>
-    <episode-num system="onscreen">S4E5</episode-num>
   </programme>
   <programme channel="5.uk" start="20261227084500 +0000" stop="20261227090000 +0000">
     <title lang="en">New: The Patrick Star Show</title>
@@ -3947,7 +3945,7 @@
   <programme channel="5Action.uk" start="20261226231500 +0000" stop="20261227001500 +0000">
     <title lang="en">Waterhole #3</title>
     <desc lang="en">Western comedy starring James Coburn and Carroll O'Connor. A stolen gold shipment sparks a deadly chase across Arizona as gambler Lewton Cole, bandits and the law race to claim the loot. (1967)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e1cee443-be4b-4d48-8178-3f28d9ae3aeb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b456192f-2d71-4546-b79e-73a4eee22b59/cover"/>
   </programme>
   <programme channel="5Action.uk" start="20261227001500 +0000" stop="20261227002000 +0000">
     <title lang="en">Entertainment News on 5</title>
@@ -3959,7 +3957,7 @@
   <programme channel="5Action.uk" start="20261227002000 +0000" stop="20261227012000 +0000">
     <title lang="en">Waterhole #3</title>
     <desc lang="en">Western comedy starring James Coburn and Carroll O'Connor. A stolen gold shipment sparks a deadly chase across Arizona as gambler Lewton Cole, bandits and the law race to claim the loot. (1967)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e1cee443-be4b-4d48-8178-3f28d9ae3aeb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b456192f-2d71-4546-b79e-73a4eee22b59/cover"/>
   </programme>
   <programme channel="5Action.uk" start="20261227012000 +0000" stop="20261227021500 +0000">
     <title lang="en">The X-Files</title>
@@ -5290,8 +5288,6 @@
     <desc lang="en">Dwayne is turned into a tracker dog to help his uncle to catch the Smurfs - he's been promised a Snap. Thanks to his flair, he even finds the Smurf village!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/111bb5eb-6f5f-426e-a069-668ec3ab6c9d/cover"/>
     <premiere/>
-    <episode-num system="xmltv_ns">3.4.0</episode-num>
-    <episode-num system="onscreen">S4E5</episode-num>
   </programme>
   <programme channel="5Plus1.uk" start="20261227094500 +0000" stop="20261227100000 +0000">
     <title lang="en">New: The Patrick Star Show</title>
@@ -19008,11 +19004,11 @@
     <icon src="https://images.metadata.sky.com/pd-image/c67112a1-12aa-48b3-9954-ed2fbb79d4e7/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261227083000 +0000" stop="20261227090000 +0000">
-    <title lang="en">Review 2026: The Biggest Stories</title>
-    <desc lang="en">1/4. BBC News looks back at some of the biggest stories of the year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a662d32-10f0-4db9-a8ae-75d0d7880117/cover"/>
-    <episode-num system="xmltv_ns">2025.0.0</episode-num>
-    <episode-num system="onscreen">S2026E1</episode-num>
+    <title lang="en">Review</title>
+    <desc lang="en">4/4. BBC News remembers some of those who have left us this year.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2870d506-948f-440f-9df2-5230ba50c604/cover"/>
+    <episode-num system="xmltv_ns">2025.3.0</episode-num>
+    <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
   <programme channel="BBCNews.uk" start="20261227090000 +0000" stop="20261227093000 +0000">
     <title lang="en">BBC News</title>
@@ -19052,7 +19048,7 @@
   <programme channel="BBCNews.uk" start="20261227123000 +0000" stop="20261227130000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/28b084f9-bd4f-470e-90c8-1770775ee952/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7cd84496-33ec-4483-8926-d7ad5bf6a9b0/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261227130000 +0000" stop="20261227133000 +0000">
     <title lang="en">BBC News</title>
@@ -39998,7 +39994,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261227090000 +0000" stop="20261227100000 +0000">
     <title lang="en">Broadcasting House</title>
-    <desc lang="en">The Sunday morning news magazine programme. Presented by Paddy O'Connell.</desc>
+    <desc lang="en">As 2026 comes to a close, we bring you interviews with Delia Smith and Sir Tim Berners-Lee.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d12efefb-d930-4e18-a78a-9f974a6c0d2b/cover"/>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261227100000 +0000" stop="20261227110000 +0000">
@@ -41430,7 +41426,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261227090000 +0000" stop="20261227100000 +0000">
     <title lang="en">Broadcasting House</title>
-    <desc lang="en">The Sunday morning news magazine programme. Presented by Paddy O'Connell.</desc>
+    <desc lang="en">As 2026 comes to a close, we bring you interviews with Delia Smith and Sir Tim Berners-Lee.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d12efefb-d930-4e18-a78a-9f974a6c0d2b/cover"/>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261227100000 +0000" stop="20261227110000 +0000">
@@ -43213,12 +43209,12 @@
     <desc lang="en">Live rugby union commentary from BBC Radio Bristol of Bath v Leicester Tigers in the PREM.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7613c089-75fd-42a5-9e9b-a8238c1e5dec/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261227193000 +0000" stop="20261227230500 +0000">
+  <programme channel="BBCR5SX.uk" start="20261227193000 +0000" stop="20261227225500 +0000">
     <title lang="en">This Is Sports Extra</title>
     <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1f639266-746a-454a-801c-31e0720ddbdf/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261227230500 +0000" stop="20261228073000 +0000">
+  <programme channel="BBCR5SX.uk" start="20261227225500 +0000" stop="20261228073000 +0000">
     <title lang="en">International Cricket</title>
     <desc lang="en">Live ball-by-ball cricket commentary from ABC Sport of Australia v New Zealand on day 3 of the 3rd Test in Melbourne.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d8330c79-df46-485a-85d4-57a3b6efff7d/cover"/>
@@ -43238,12 +43234,12 @@
     <desc lang="en">Live rugby union commentary of Harlequins v Northampton Saints in the PREM.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d0528690-0b66-47a3-90cf-6b4fa0b56cb5/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261228190000 +0000" stop="20261228230500 +0000">
+  <programme channel="BBCR5SX.uk" start="20261228190000 +0000" stop="20261228225500 +0000">
     <title lang="en">This Is Sports Extra</title>
     <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7f5613d7-a45b-4318-904e-81c3bb2a77fd/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261228230500 +0000" stop="20261229073000 +0000">
+  <programme channel="BBCR5SX.uk" start="20261228225500 +0000" stop="20261229073000 +0000">
     <title lang="en">International Cricket</title>
     <desc lang="en">Live ball-by-ball cricket commentary from ABC Sport of Australia v New Zealand on day 4 of the 3rd Test in Melbourne.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3b25aa3a-a3f7-49c2-9e8f-1a6f68b5027a/cover"/>
@@ -43258,12 +43254,12 @@
     <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/735aae2b-eb10-40f8-808a-8117df54ae16/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261229180000 +0000" stop="20261229230500 +0000">
+  <programme channel="BBCR5SX.uk" start="20261229180000 +0000" stop="20261229225500 +0000">
     <title lang="en">This Is Sports Extra</title>
     <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/368aea30-09ab-4dc1-8e3e-b15ba5284b0e/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20261229230500 +0000" stop="20261230073000 +0000">
+  <programme channel="BBCR5SX.uk" start="20261229225500 +0000" stop="20261230073000 +0000">
     <title lang="en">International Cricket</title>
     <desc lang="en">Live ball-by-ball cricket commentary from ABC Sport of Australia v New Zealand on day 5 of the 3rd Test in Melbourne.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b5eca89-bfe0-4ca7-830f-0214df0e25d3/cover"/>
@@ -48078,7 +48074,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261230190000 +0000" stop="20261230220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6x4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261230220000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Late Show</title>
@@ -49353,11 +49349,6 @@
     <title lang="en">BBC News NI update</title>
     <desc lang="en">The latest national and international news.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0fba6fdb-4a5d-4248-9f82-e3696d62746d/cover"/>
-  </programme>
-  <programme channel="BBCRadioGaidhael.uk" start="20261226130000 +0000" stop="20261227090000 +0000">
-    <title lang="en">Mar Radio Alba</title>
-    <desc lang="en">Tha BBC Radio nan Gaidheal mar BBC Radio Alba. BBC Radio nan Gaidheal joins BBC Radio Scotland.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1206c893-b3ec-4f03-a68d-c619f62d5b74/cover"/>
   </programme>
   <programme channel="BBCRadioGaidhael.uk" start="20261227090000 +0000" stop="20261227093000 +0000">
     <title lang="en">Dèanamaid Adhradh</title>
@@ -50861,7 +50852,7 @@
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261227150000 +0000" stop="20261227170000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e175867f6766d2696396679455ca61ae5?w=800"/>
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
@@ -51041,7 +51032,7 @@
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261231190000 +0000" stop="20261231210000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e175867f6766d2696396679455ca61ae5?w=800"/>
   </programme>
   <programme channel="BBCRadioLeeds.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
@@ -51264,7 +51255,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261230190000 +0000" stop="20261230220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6x4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261230220000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Late Show</title>
@@ -51360,7 +51351,7 @@
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261227060000 +0000" stop="20261227100000 +0000">
     <title lang="en">Fiona Mills</title>
-    <desc lang="en">Fiona has a bright start to your day with ideas for the weekend.</desc>
+    <desc lang="en">Fiona has a bright start to your day plus gardening with Paul and Doug after 9.</desc>
     <icon src="http://img.freeviewplay.net/e94a15a98868e73693bda2f99aa6af320?w=800"/>
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
@@ -51375,7 +51366,7 @@
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261227150000 +0000" stop="20261227170000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e1b6f70a6cea51e10fc9332e1668916ca?w=800"/>
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
@@ -51560,7 +51551,7 @@
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261231190000 +0000" stop="20261231210000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e1b6f70a6cea51e10fc9332e1668916ca?w=800"/>
   </programme>
   <programme channel="BBCRadioLincolnshire.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
@@ -51670,7 +51661,7 @@
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261227060000 +0000" stop="20261227100000 +0000">
     <title lang="en">Inspirit with Jumoké Fashola</title>
-    <desc lang="en">Debating the week's big religious, moral and ethical issues.</desc>
+    <desc lang="en">Shamsul Abdin MBE, Author Beena Nadeem &amp; Jamiel Devernay-Laurence on Ballet Nights.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2c84e34-ea2d-4b97-94d3-207216e36b77/cover"/>
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
@@ -51685,7 +51676,7 @@
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261227150000 +0000" stop="20261227170000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/03e26ea5-7b95-4039-aca5-d1bdbf941bb5/cover"/>
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
@@ -51860,7 +51851,7 @@
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261231190000 +0000" stop="20261231210000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a6c96623-42a3-424a-92c3-09b382f0874f/cover"/>
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
@@ -54086,7 +54077,7 @@
   </programme>
   <programme channel="BBCRadioTees.uk" start="20261227150000 +0000" stop="20261227170000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e9e86a4155d3b6648fcdac2c27cc9060b?w=800"/>
   </programme>
   <programme channel="BBCRadioTees.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
@@ -54271,7 +54262,7 @@
   </programme>
   <programme channel="BBCRadioTees.uk" start="20261231190000 +0000" stop="20261231210000 +0000">
     <title lang="en">The Make a Difference Show</title>
-    <desc lang="en">Gaby Roslin talks to some amazing people making a difference where we live.</desc>
+    <desc lang="en">Gaby Roslin respins the fantastic stars of screen, theatre and music from 2026.</desc>
     <icon src="http://img.freeviewplay.net/e9e86a4155d3b6648fcdac2c27cc9060b?w=800"/>
   </programme>
   <programme channel="BBCRadioTees.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
@@ -56740,8 +56731,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.50.0</episode-num>
-    <episode-num system="onscreen">S2026E51</episode-num>
+    <episode-num system="xmltv_ns">2025.49.0</episode-num>
+    <episode-num system="onscreen">S2026E50</episode-num>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -57652,8 +57643,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.50.0</episode-num>
-    <episode-num system="onscreen">S2026E51</episode-num>
+    <episode-num system="xmltv_ns">2025.49.0</episode-num>
+    <episode-num system="onscreen">S2026E50</episode-num>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -58564,8 +58555,8 @@
     <title lang="en">Top of the Pops: Review of the Year 2026</title>
     <desc lang="en">Clara Amfo looks back over the musical stories and highlights of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f401bb8d-237c-4ae4-9b7e-ba3b21dadb51/cover"/>
-    <episode-num system="xmltv_ns">2025.50.0</episode-num>
-    <episode-num system="onscreen">S2026E51</episode-num>
+    <episode-num system="xmltv_ns">2025.49.0</episode-num>
+    <episode-num system="onscreen">S2026E50</episode-num>
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="en">Festive House of Games</title>
@@ -59030,7 +59021,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227060600 +0000" stop="20261227070000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Israel said it targeted Abu Issa at an apartment building south of Lebanon's capital Beirut.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9e8b1456-fd48-4e8f-aa3b-8edd15b48739/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227070000 +0000" stop="20261227070600 +0000">
@@ -59040,7 +59031,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227070600 +0000" stop="20261227080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">The sit-in has been paused following the death of a top Hezbollah commander in an Israeli strike.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/68b82fc8-632c-4433-ab7f-52c418a8ee00/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227080000 +0000" stop="20261227080600 +0000">
@@ -59050,7 +59041,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227080600 +0000" stop="20261227090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Bilal Abu Issa was killed in an Israeli airstrike on an apartment building south of the Lebanese capital Beirut.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/84fe0d58-07ee-4193-a467-7cd249fde42b/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227090000 +0000" stop="20261227090600 +0000">
@@ -59140,7 +59131,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227130600 +0000" stop="20261227140000 +0000">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">President Aoun says strikes are a dangerous escalation after top Hezbollah military commander is killed.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/68a4cc2e-c012-463d-b830-1f6829846c82/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261227140000 +0000" stop="20261227140600 +0000">
@@ -71134,12 +71125,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261231220000 +0000" stop="20261231230001 +0000">
     <title lang="en">The Year in Review 2026: Singapore - 1/4</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Singapore is menaced by secret society gangs where criminality rules the streets. A revolutionary prison offers a chance for gangsters to reform but all is not what it seems there.</desc>
     <icon src="http://img.freeviewplay.net/eec09c14f24f758776331bfb2e8b16fc8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261231230001 +0000" stop="20270101000001 +0000">
     <title lang="en">Riot Island</title>
-    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
+    <desc lang="en">No further information...</desc>
     <icon src="http://img.freeviewplay.net/e991ba7057cbccdcd83287699bddf3472?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101000001 +0000" stop="20270101003003 +0000">
@@ -71154,27 +71145,27 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20270101010005 +0000" stop="20270101020001 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">In the far-flung and forested region of Chhattisgarh, a unique academy is teaching the area's indigenous tribal children the ancient sport of Mallakhamb.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101020001 +0000" stop="20270101030002 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the northernmost part of Taiwan is enabling their students to get an education in the waters that they thrive in.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101030002 +0000" stop="20270101040004 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the town of Dumingag, Zamboanga Del Sur has resorted to an unique curriculum to help their students earn a living.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101040004 +0000" stop="20270101050007 +0000">
     <title lang="en">Feeding A City</title>
-    <desc lang="en">Feeding A City looks at Singapore's fight for food security amidst a global pandemic. Find out how scientists, farmers, entrepreneurs and policymakers aim to create a more sustainable food future.</desc>
+    <desc lang="en">Some 10% of Singapore's food supply comes from local farms. The aim is to boost this three-fold by 2030. But how does farming look like in a modern metropolis? And who are the people keeping us fed?</desc>
     <icon src="http://img.freeviewplay.net/ef3d9bcf708ce4a4cbe816b025c715279?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101050007 +0000" stop="20270101060004 +0000">
     <title lang="en">Riot Island</title>
-    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
+    <desc lang="en">Singapore is menaced by secret society gangs where criminality rules the streets. A revolutionary prison offers a chance for gangsters to reform but all is not what it seems there.</desc>
     <icon src="http://img.freeviewplay.net/e991ba7057cbccdcd83287699bddf3472?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101060004 +0000" stop="20270101063001 +0000">
@@ -71189,27 +71180,27 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20270101070003 +0000" stop="20270101080001 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">In the far-flung and forested region of Chhattisgarh, a unique academy is teaching the area's indigenous tribal children the ancient sport of Mallakhamb.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101080001 +0000" stop="20270101090007 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the northernmost part of Taiwan is enabling their students to get an education in the waters that they thrive in.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101090007 +0000" stop="20270101100000 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the town of Dumingag, Zamboanga Del Sur has resorted to an unique curriculum to help their students earn a living.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101100000 +0000" stop="20270101110001 +0000">
     <title lang="en">The Year in Review 2026: Singapore - 1/4</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Singapore is menaced by secret society gangs where criminality rules the streets. A revolutionary prison offers a chance for gangsters to reform but all is not what it seems there.</desc>
     <icon src="http://img.freeviewplay.net/eec09c14f24f758776331bfb2e8b16fc8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101110001 +0000" stop="20270101120001 +0000">
     <title lang="en">Riot Island</title>
-    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e991ba7057cbccdcd83287699bddf3472?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101120001 +0000" stop="20270101123003 +0000">
@@ -71219,32 +71210,32 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20270101123003 +0000" stop="20270101130005 +0000">
     <title lang="en">Seoul At Home</title>
-    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
+    <desc lang="en">In the far-flung and forested region of Chhattisgarh, a unique academy is teaching the area's indigenous tribal children the ancient sport of Mallakhamb.</desc>
     <icon src="http://img.freeviewplay.net/ea08fb8b35e5dfe97f031e4a239b60a0b?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101130005 +0000" stop="20270101140001 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the northernmost part of Taiwan is enabling their students to get an education in the waters that they thrive in.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101140001 +0000" stop="20270101150002 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the town of Dumingag, Zamboanga Del Sur has resorted to an unique curriculum to help their students earn a living.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101150002 +0000" stop="20270101160004 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">Some 10% of Singapore's food supply comes from local farms. The aim is to boost this three-fold by 2030. But how does farming look like in a modern metropolis? And who are the people keeping us fed?</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101160004 +0000" stop="20270101170007 +0000">
     <title lang="en">Feeding A City</title>
-    <desc lang="en">Feeding A City looks at Singapore's fight for food security amidst a global pandemic. Find out how scientists, farmers, entrepreneurs and policymakers aim to create a more sustainable food future.</desc>
+    <desc lang="en">Singapore is menaced by secret society gangs where criminality rules the streets. A revolutionary prison offers a chance for gangsters to reform but all is not what it seems there.</desc>
     <icon src="http://img.freeviewplay.net/ef3d9bcf708ce4a4cbe816b025c715279?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101170007 +0000" stop="20270101180004 +0000">
     <title lang="en">Riot Island</title>
-    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e991ba7057cbccdcd83287699bddf3472?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101180004 +0000" stop="20270101183001 +0000">
@@ -71254,77 +71245,77 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20270101183001 +0000" stop="20270101190003 +0000">
     <title lang="en">Seoul At Home</title>
-    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
+    <desc lang="en">In the far-flung and forested region of Chhattisgarh, a unique academy is teaching the area's indigenous tribal children the ancient sport of Mallakhamb.</desc>
     <icon src="http://img.freeviewplay.net/ea08fb8b35e5dfe97f031e4a239b60a0b?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101190003 +0000" stop="20270101200001 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the northernmost part of Taiwan is enabling their students to get an education in the waters that they thrive in.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101200001 +0000" stop="20270101210007 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">A remote school in the town of Dumingag, Zamboanga Del Sur has resorted to an unique curriculum to help their students earn a living.</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101210007 +0000" stop="20270101220000 +0000">
     <title lang="en">Never Out Of Reach Season 2</title>
-    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
+    <desc lang="en">No further information...</desc>
     <icon src="http://img.freeviewplay.net/ef95cba23226b100b5778cefde3508ca0?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101220000 +0000" stop="20270102000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102000000 +0000" stop="20270102020000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102020000 +0000" stop="20270102040000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102040000 +0000" stop="20270102060000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">From street food to smart tech, traditions to trending lifestyles, Singapore Hour is your ultimate insider's guide to travel, work, and play in the Lion City.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102060000 +0000" stop="20270102080000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102080000 +0000" stop="20270102100000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Feeding A City looks at Singapore's fight for food security amidst a global pandemic. Find out how scientists, farmers, entrepreneurs and policymakers aim to create a more sustainable food future.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102100000 +0000" stop="20270102120000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102120000 +0000" stop="20270102140000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102140000 +0000" stop="20270102160000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102160000 +0000" stop="20270102180000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">From street food to smart tech, traditions to trending lifestyles, Singapore Hour is your ultimate insider's guide to travel, work, and play in the Lion City.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102180000 +0000" stop="20270102200000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270102200000 +0000" stop="20270102220000 +0000">
@@ -71334,7 +71325,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20270102220000 +0000" stop="20270103000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNBCEurope.uk" start="20261226220000 +0000" stop="20261226230000 +0000">
@@ -140413,11 +140404,11 @@
   <programme channel="ITV1Granada.uk" start="20261227120500 +0000" stop="20261227133500 +0000">
     <title lang="en">The Masked Singer</title>
     <desc lang="en">Four huge celebrities compete, keeping their identities hidden. Singing to stay anonymous are Little Donkey, Secret Santa, Fairy Light and Boxing Day.</desc>
-    <icon src="https://img.freeviewplay.tv/peaf5447024e7d4a64b7bb6428db6ee33?w=800"/>
+    <icon src="https://img.freeviewplay.tv/p474b0e43243b05574e99d843e2923663?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261227133500 +0000" stop="20261227150500 +0000">
     <title lang="en">Migration</title>
-    <desc lang="en">Animated adventure comedy film featuring the voices of Kumail Nanjiani and Tresi Gazal, 2023. A family of ducks with an overprotective father try to head south for the winter.</desc>
+    <desc lang="en">Epic tale about a risk-averse duck who heads off on a huge adventure with his family. Nothing goes to plan, but that doesn't stop them from having the time of their lives!</desc>
     <icon src="https://img.freeviewplay.tv/p253d765d3ccbe01807484dd226df68dc?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261227150500 +0000" stop="20261227161000 +0000">
@@ -140428,7 +140419,7 @@
   <programme channel="ITV1Granada.uk" start="20261227161000 +0000" stop="20261227171500 +0000">
     <title lang="en">Ant &amp; Dec's Limitless Win</title>
     <desc lang="en">Ant and Dec spring a festive surprise on two audience members, who get to take on the Limitless ladder with celebrity teammates Joel Dommett and Oti Mabuse.</desc>
-    <icon src="https://img.freeviewplay.tv/pb913d5010b49beba992e2d0c2615b991?w=800"/>
+    <icon src="https://img.freeviewplay.tv/p96794a6fd9ad17effe2753951ab6477e?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261227171500 +0000" stop="20261227173000 +0000">
     <title lang="en">ITV Evening News</title>
@@ -161564,124 +161555,124 @@
     <icon src="https://images.metadata.sky.com/pd-image/23c5588a-6d23-4b91-b88e-50a15c895262/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227000000 +0000" stop="20261227010000 +0000">
-    <title lang="en">Late Night Outlet Deals</title>
-    <desc lang="en">Yiannis has top products at discounted prices. Shop now and save. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7adb1757-958b-4613-9af7-ea0d5f4af716/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bac93661-fafe-4839-a823-79493dc96b4a/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227010000 +0000" stop="20261227020000 +0000">
-    <title lang="en">Ideal World Outlet at 1am</title>
-    <desc lang="en">More Outlet bargains you can't resist - shop before stock runs out! Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c7d2e171-cc1d-4e42-9429-245352c236c1/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/67dabace-b5ad-488d-be16-39433be76f1d/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
-    <title lang="en">Ideal World After Dark 2am</title>
-    <desc lang="en">Late-night exclusives with deep discounts - perfect night owls' shopping. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/65578b5c-532c-47d3-9808-a739088e7959/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9527622e-d9bc-4b42-9a10-484afadc25e5/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
-    <title lang="en">Ideal World After Dark 3am</title>
-    <desc lang="en">Stay up for After Dark savings - limited deals you won't see again. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e97b7f05-54d4-476b-b7cd-50de89b93c8d/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/1318f793-653c-4e46-af8a-b5733ab088d2/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227040000 +0000" stop="20261227050000 +0000">
-    <title lang="en">Ideal World After Dark 4am</title>
-    <desc lang="en">Night-time steals continue - grab deals before sunrise. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a9e96fc9-cd43-48df-a0b6-d8d49fa0fdab/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bc9129c5-8d83-4adb-af43-a1ddf49d42e5/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227050000 +0000" stop="20261227060000 +0000">
-    <title lang="en">Ideal World After Dark 5am</title>
-    <desc lang="en">Final hour of After Dark - best late-night prices. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/447a5696-2aa3-4adb-8ca2-ee8053218297/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/50d88d5f-4ccb-4592-8a22-a122d0a12857/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227060000 +0000" stop="20261227070000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de87545f-ea7a-42ca-87e0-8ff987025f77/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/17cb7ccd-a74f-4958-9567-010e2d19d2bb/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227070000 +0000" stop="20261227080000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de87545f-ea7a-42ca-87e0-8ff987025f77/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9974efbf-3c23-40af-83f7-ee45fcdc3d57/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227080000 +0000" stop="20261227090000 +0000">
-    <title lang="en">Ideal World Breakfast Club</title>
-    <desc lang="en">Start your day with must-have beauty buys - fresh deals every morning. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/de87545f-ea7a-42ca-87e0-8ff987025f77/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bc9805dc-3ef2-42eb-a85f-dcef7cd5446c/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227090000 +0000" stop="20261227100000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ba0b3afa-0188-4ea3-bcc4-58147f0a2522/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227100000 +0000" stop="20261227110000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c7845b75-7fa3-4b04-ada8-4766656ac729/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227110000 +0000" stop="20261227120000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0c0de1e1-bc6c-41db-889c-768272459198/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227120000 +0000" stop="20261227130000 +0000">
-    <title lang="en">Star Buy Special</title>
-    <desc lang="en">Catch our Star Buy - limited stock at jaw-dropping prices. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/30ea67d1-2eb9-4f68-b1c8-5b98c4453570/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/45a90022-b5ec-4ed7-98ea-ffab0f1cdb45/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227130000 +0000" stop="20261227140000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/94294af2-d6f0-4390-944e-2a97a1bc37b8/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227140000 +0000" stop="20261227150000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/263a7a41-464e-40f7-9aa9-1d9e9e1946fd/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227150000 +0000" stop="20261227160000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/91474916-8d42-46b3-bf9d-efc42ecf1433/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227160000 +0000" stop="20261227170000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/17398720-35d6-4639-8795-d7f2a670675c/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/450a79a3-3705-4faa-9b8d-3fd4c0191370/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227180000 +0000" stop="20261227190000 +0000">
-    <title lang="en">Yesterday's Pick of the Day</title>
-    <desc lang="en">Yesterday's Pick of the Day- Last Chance - very limited stock dependent! Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/935d0815-ef12-4a57-b805-b22c5f083835/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a4c81ff0-d82f-44ea-a80e-1ee1e64df542/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227190000 +0000" stop="20261227200000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c69c2e2-b6f5-4354-85a2-2a278b84dc02/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cc35b00c-2ddc-4a0a-ba30-e4ae0487156f/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227200000 +0000" stop="20261227210000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c69c2e2-b6f5-4354-85a2-2a278b84dc02/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c4664842-43bc-448b-866c-d5afc01209f8/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227210000 +0000" stop="20261227220000 +0000">
-    <title lang="en">Prime Time Shopping</title>
-    <desc lang="en">Exclusive Prime Time offers - the biggest deals tonight. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c69c2e2-b6f5-4354-85a2-2a278b84dc02/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ce12efcc-ba7a-4f33-ad25-2784680cbec5/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227220000 +0000" stop="20261227230000 +0000">
-    <title lang="en">Pick of the Day</title>
-    <desc lang="en">LIVE Mike Mason has the pick of the day. Lab Life Maximus. Limited stock. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b0b9632e-375c-4a56-996b-cefc64961d7c/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6077c26b-9682-4e26-870a-492cf78fcb9b/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title lang="en">Ideal World Shopping</title>
-    <desc lang="en">Unmissable picks across fashion, home, and beauty today. Call 0800 151 2345 or visit idealworld.tv</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630d0861-e5f2-4922-95c0-039a0e30f8e7/cover"/>
+    <title lang="en">LIVE - Year End Clearance</title>
+    <desc lang="en">LIVE - Year End Clearance Biggest Deals of the Year across Home, Accessories, Beauty and Fashion. Call 0800 151 2345 or visit idealworld.tv</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/68b3eed6-27a0-435a-bc4c-e0d36ac23ce8/cover"/>
   </programme>
   <programme channel="IdealWorld.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
     <title lang="en">Late Night Outlet Deals</title>
@@ -163285,7 +163276,7 @@
   </programme>
   <programme channel="LBCNews.uk" start="20261231190000 +0000" stop="20270101001500 +0000">
     <title lang="en">Dominic Ellis</title>
-    <desc lang="en">Where the news never stops. Dominic Ellis has the latest as the world welcomes in 2027.</desc>
+    <desc lang="en">Where the news never stops. Dominic Ellis has the latest as the UK welcomes in 2027.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04fa19fb-0ba4-4e9e-8504-672edf4c00d1/cover"/>
   </programme>
   <programme channel="LBCNews.uk" start="20270101001500 +0000" stop="20270101030000 +0000">
@@ -180125,11 +180116,6 @@
     <desc lang="en">Trying to impress with your cool moves? Give these a go, as we party hard on NOW 80s.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2437201c-98db-4280-8154-ab7f5b6fd4e5/cover"/>
   </programme>
-  <programme channel="Now90s.uk" start="20261226150000 +0000" stop="20261227030000 +0000">
-    <title lang="en">Every Number 1 of the 90s!</title>
-    <desc lang="en">In order - Mark Goodier's 12 hour journey through the decade's biggest number 1 songs, from Vanilla Ice &amp; Chesney Hawkes to Boyzone, Backstreet Boys &amp; B*Witched.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8b943a6c-e979-4821-a5ad-4f93f722e95c/cover"/>
-  </programme>
   <programme channel="Now90s.uk" start="20261227030000 +0000" stop="20261227060000 +0000">
     <title lang="en">Sold &amp; Downloaded: The UK's Best!</title>
     <desc lang="en">From physical sales in the 90s to digital downloads in the 00s! Every track was a smash hit and every video a UK chart number one!</desc>
@@ -183720,7 +183706,7 @@
     <desc lang="en">See our specially selected range of beauty products in the Beauty Edit.Meet in-the-know beauty experts and learn from the best, all within QVC's beauty Edit.</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261228100000 +0000" stop="20261228110000 +0000">
-    <title lang="en">skinSense by Katy Pullinger</title>
+    <title lang="en">skinSense by Abi Cleeve</title>
     <desc lang="en">Bringing together the latest, ground-breaking technology with the highest grade concentration of unique active ingredients, discover long-lasting skincare with anti-ageing benefits from skinSense</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261228110000 +0000" stop="20261228120000 +0000">
@@ -183812,7 +183798,7 @@
     <desc lang="en">See our specially selected range of beauty products in the Beauty Edit.Meet in-the-know beauty experts and learn from the best, all within QVC's beauty Edit.</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261229100000 +0000" stop="20261229110000 +0000">
-    <title lang="en">skinSense by Katy Pullinger</title>
+    <title lang="en">skinSense by Abi Cleeve</title>
     <desc lang="en">Bringing together the latest, ground-breaking technology with the highest grade concentration of unique active ingredients, discover long-lasting skincare with anti-ageing benefits from skinSense</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261229110000 +0000" stop="20261229120000 +0000">
@@ -183906,7 +183892,7 @@
     <title lang="en">Beauty Must Haves</title>
   </programme>
   <programme channel="QVC2.uk" start="20261230110000 +0000" stop="20261230120000 +0000">
-    <title lang="en">skinSense by Katy Pullinger</title>
+    <title lang="en">skinSense by Abi Cleeve</title>
     <desc lang="en">Bringing together the latest, ground-breaking technology with the highest grade concentration of unique active ingredients, discover long-lasting skincare with anti-ageing benefits from skinSense</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261230120000 +0000" stop="20261230130000 +0000">
@@ -210916,8 +210902,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Mae Baba Glas yn brysur tu hwnt heddiw ond yn lwcus iawn, mae ganddo rywun i'w helpu. Pwy tybed? Baba Glas is very busy but someone is on hand to help.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/902ae5d7-d07f-42e2-846e-d251064508c4/cover"/>
-    <episode-num system="xmltv_ns">0.5.0</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
+    <episode-num system="xmltv_ns">0.4.0</episode-num>
+    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261228061000 +0000" stop="20261228062500 +0000">
     <title lang="en">Pablo</title>
@@ -211059,8 +211045,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Taflu peli eira sy'n mynd â bryd y Cymylaubychain ond am ryw reswm, dydy peli eira Haul ddim cystal â rhai pawb arall. The friends enjoy playing with snowballs but Haul's aren't very good!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5fc4762f-aa64-4366-af6a-bd340176eff1/cover"/>
-    <episode-num system="xmltv_ns">0.15.0</episode-num>
-    <episode-num system="onscreen">S1E16</episode-num>
+    <episode-num system="xmltv_ns">0.14.0</episode-num>
+    <episode-num system="onscreen">S1E15</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261228101500 +0000" stop="20261228102500 +0000">
     <title lang="en">Pablo</title>
@@ -211702,8 +211688,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Beth sydd yn codi ofn ar y ceffylau nen heddiw? What is frightening the horses today?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/214d3a72-1443-4be0-b1a8-5f6cb40e1c31/cover"/>
-    <episode-num system="xmltv_ns">0.11.0</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
+    <episode-num system="xmltv_ns">0.10.0</episode-num>
+    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261230061000 +0000" stop="20261230062500 +0000">
     <title lang="en">Pablo</title>
@@ -211886,8 +211872,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Mae'n noson fawr i'r Lleuad heno, ei chynhaeaf cynta' ac mae'n benderfynol o'i fwynhau! It's an exciting night for Lleuad tonight - her first harvest moon.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/143ea2d8-3263-4d55-be51-d8dded2f581d/cover"/>
-    <episode-num system="xmltv_ns">0.7.0</episode-num>
-    <episode-num system="onscreen">S1E8</episode-num>
+    <episode-num system="xmltv_ns">0.6.0</episode-num>
+    <episode-num system="onscreen">S1E7</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261230112000 +0000" stop="20261230112500 +0000">
     <title lang="en">Blociau Lliw</title>
@@ -212586,8 +212572,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Heno yw noson hira'r gaeaf ac mae Lleuad eisiau sglein gwerth chweil er mwyn iddi ddisgleirio drwy'r nos. It's the longest night of the winter and Lleuad wants to shine right through.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/099c112f-3840-4ccc-a654-93616a405e00/cover"/>
-    <episode-num system="xmltv_ns">0.12.0</episode-num>
-    <episode-num system="onscreen">S1E13</episode-num>
+    <episode-num system="xmltv_ns">0.11.0</episode-num>
+    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20270101101500 +0000" stop="20270101102500 +0000">
     <title lang="en">Pablo</title>
@@ -212687,8 +212673,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Mae'n ddiwrnod hyfryd o aeaf yn y nen a phawb wrth eu bodd! It's a cold winter's day and everyone is happy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a71cbe1d-66f0-4d70-8f0b-bf9c5603f5a4/cover"/>
-    <episode-num system="xmltv_ns">0.13.0</episode-num>
-    <episode-num system="onscreen">S1E14</episode-num>
+    <episode-num system="xmltv_ns">0.12.0</episode-num>
+    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20270101162000 +0000" stop="20270101163000 +0000">
     <title lang="en">Dreigiau Cadi</title>
@@ -227011,214 +226997,214 @@
     <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227060000 +0000" stop="20261227070000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Lucy Q Clearance with Andy ,</title>
+    <desc lang="en">...with Andy H. Unmissable deals on Lucy Q's iconic jewellery designs - grab your favourites before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/dadaa931-977f-4e33-b593-332fefa42c74/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227070000 +0000" stop="20261227080000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Lucy Q Clearance with Andy ,</title>
+    <desc lang="en">...with Andy H. Unmissable deals on Lucy Q's iconic jewellery designs - grab your favourites before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b2b9663b-bceb-4f69-a44d-6200f3168dd8/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227080000 +0000" stop="20261227090000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Home Clearance with ,</title>
+    <desc lang="en">...with Andy H. Refresh your space with our Home Clearance, where chic decor meets unbeatable prices, turning houses into dream homes without the hefty price tag.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/19f0435f-bc3c-4ee5-a1f6-c9bc4d1cba67/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227090000 +0000" stop="20261227100000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Home Clearance with ,</title>
+    <desc lang="en">...with Andy H. Refresh your space with our Home Clearance, where chic decor meets unbeatable prices, turning houses into dream homes without the hefty price tag.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/17054ef6-d56d-430d-bea7-1766acf437fd/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227100000 +0000" stop="20261227110000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Boxing Day Sale with Jo &amp; ,</title>
+    <desc lang="en">...with Jo &amp; Vikram. Celebrate our Boxing Day Sale with sparkling jewellery, fabulous fashion, beauty essentials and unmissable deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/abc93c90-05e4-4ed0-a387-751ec459a6d9/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227110000 +0000" stop="20261227120000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Boxing Day Sale with Jo &amp; ,</title>
+    <desc lang="en">...with Jo &amp; Vikram. Celebrate our Boxing Day Sale with sparkling jewellery, fabulous fashion, beauty essentials and unmissable deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3f53ce6f-63e8-408c-ba3e-02b236cb0017/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227120000 +0000" stop="20261227130000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Boxing Day Sale with Jo &amp; ,</title>
+    <desc lang="en">...with Jo &amp; Vikram. Celebrate our Boxing Day Sale with sparkling jewellery, fabulous fashion, beauty essentials and unmissable deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/35f275cf-f524-4116-81b5-75e2fbb4aecb/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227130000 +0000" stop="20261227140000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Boxing Day Sale with Jo &amp; ,</title>
+    <desc lang="en">...with Jo &amp; Vikram. Celebrate our Boxing Day Sale with sparkling jewellery, fabulous fashion, beauty essentials and unmissable deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cce8150b-a2c9-4086-b49a-8cd4d5eb47c1/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227140000 +0000" stop="20261227150000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Lab Grown Diamond Clearance ,</title>
+    <desc lang="en">...Clearance Deals with Jenny &amp; Buddhi. Unearth unbeatable prices on sustainable sparkle with our Lab-Grown Diamond Smackdown Deals. Eco-chic meets budget-friendly luxury!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2254bed3-6161-4795-9b5c-5d2ae3de298a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227150000 +0000" stop="20261227160000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Lab Grown Diamond Clearance ,</title>
+    <desc lang="en">...Clearance Deals with Jenny &amp; Buddhi. Unearth unbeatable prices on sustainable sparkle with our Lab-Grown Diamond Smackdown Deals. Eco-chic meets budget-friendly luxury!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/714e7268-8051-4039-83f0-3bb283f0d3bb/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227160000 +0000" stop="20261227170000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Lab Grown Diamond Clearance ,</title>
+    <desc lang="en">...Clearance Deals with Jenny &amp; Buddhi. Unearth unbeatable prices on sustainable sparkle with our Lab-Grown Diamond Smackdown Deals. Eco-chic meets budget-friendly luxury!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ab63f46a-15d5-407c-ba93-0e644be5de03/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">9K Gold Clearance with Jenny ,</title>
+    <desc lang="en">...with Jenny &amp; Buddhi. Golden opportunities await, offering you the chance to adorn yourself with luxurious pieces that won't break the bank.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a175e9a4-3689-427f-881c-1b67cc94a06b/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227180000 +0000" stop="20261227190000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Silver Clearance with Marina ,</title>
+    <desc lang="en">...Marina &amp; Steve. Timeless elegance on sale! Stunning silver jewellery at prices that shine brighter than ever.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d49a5c39-e0e8-434d-b96d-13cad2b352ff/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227190000 +0000" stop="20261227200000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Silver Clearance with Marina ,</title>
+    <desc lang="en">...Marina &amp; Steve. Timeless elegance on sale! Stunning silver jewellery at prices that shine brighter than ever.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3fcd00ab-d31f-4730-9c45-45016dbaa557/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227200000 +0000" stop="20261227210000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Turkizite Clearance with ,</title>
+    <desc lang="en">...Marina &amp; Steve. The Turkizite Clearance deal is here! Capture the colour-changing magic at unbeatable prices. Don't miss out - once they're gone, they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/30cdb98b-2d83-436b-ab28-663ff55626e3/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227210000 +0000" stop="20261227220000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Turkizite Clearance with ,</title>
+    <desc lang="en">...Marina &amp; Steve. The Turkizite Clearance deal is here! Capture the colour-changing magic at unbeatable prices. Don't miss out - once they're gone, they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/80f50ce7-688b-4f76-963f-49432bc605da/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227220000 +0000" stop="20261227230000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Tanzanite Clearance with ,</title>
+    <desc lang="en">...Andrew. From the heart of Mount Kilimanjaro to your living room, these tanzanite treasures are looking for a place to call home. Join us for an evening of sparkle and splendor!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6336b918-f274-4a17-833a-d66ff7027698/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227230000 +0000" stop="20261228000000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Tanzanite Clearance with ,</title>
+    <desc lang="en">...Andrew. From the heart of Mount Kilimanjaro to your living room, these tanzanite treasures are looking for a place to call home. Join us for an evening of sparkle and splendor!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6f079484-f808-4aad-9bed-addc2432e309/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Jewellery Clearance with Andrew</title>
+    <desc lang="en">Sparkle for less! Shop stunning jewellery at unbeatable clearance prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9e02628f-8934-4c14-b959-bd12e70276fd/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228010000 +0000" stop="20261228020000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Jewellery Clearance with Andrew</title>
+    <desc lang="en">Sparkle for less! Shop stunning jewellery at unbeatable clearance prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/dbffdc64-90e2-4873-915e-1728988b1ff7/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228020000 +0000" stop="20261228030000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Accessories Clearance with Edd</title>
+    <desc lang="en">Snag the ultimate deal at our Accessories Clearance, where fabulous finds are just waiting to give your look that extra pop!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/02d65290-39df-40cf-8a7d-b470a71532cd/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228030000 +0000" stop="20261228040000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Genuine Leather Handbag Clearance</title>
+    <desc lang="en">...Clearance with Edd. Discover stylish genuine leather handbags, timeless designs and everyday elegance in our exclusive clearance event.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c228d9a9-dc47-4efa-96e3-acaa8e7ab2a4/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228040000 +0000" stop="20261228050000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Watch Clearance with Edd</title>
+    <desc lang="en">...with Edd. A new collection of classic, iconic designs. There's a style for every wrist.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/bb32ade9-7aca-4ff9-afcf-5cd82d87d030/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228050000 +0000" stop="20261228060000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Gold Clearance with Edd</title>
+    <desc lang="en">...Edd. Dive into our Gold Clearance for the chance to adorn in luxury, with pieces that shine without dimming your savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d87dc9db-17d5-46fc-8402-1792dfe5b630/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228060000 +0000" stop="20261228070000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Jenny</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ce0f31e4-7628-4272-b6cb-6f16c341ba66/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228070000 +0000" stop="20261228080000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Jenny &amp; Vikram. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/276d38ea-8ad4-4d69-b44f-90db8247071d/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228080000 +0000" stop="20261228090000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Jenny &amp; Vikram. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/c7b09b9d-9f4e-4a63-9e74-8fc3d526b59e/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228090000 +0000" stop="20261228100000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Jenny &amp; Vikram. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/5ece5411-e479-4837-bd01-16e5dba121ff/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228100000 +0000" stop="20261228110000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Cris &amp; Buddhi. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b0d36227-6f9f-436d-a275-79313ed82e05/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228110000 +0000" stop="20261228120000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Cris &amp; Buddhi. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/cfafbc0c-7ebe-4c87-a224-0c7e8e2e284a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228120000 +0000" stop="20261228130000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Cris &amp; Buddhi. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/4a6887b6-b47e-49bd-b8f0-3c915a50b7a1/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228130000 +0000" stop="20261228140000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Cris &amp; Buddhi. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b928b589-6f98-4a1c-a13c-abd137df773c/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228140000 +0000" stop="20261228150000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Mark</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/df1e3bf3-ebcd-4dab-ac8f-d2ad2234717a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228150000 +0000" stop="20261228160000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Mark</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7b3d52e5-8296-43a3-ba5e-ea2661c6422a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228160000 +0000" stop="20261228170000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Mark</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/57d997b4-3b2b-40eb-9710-e932bda07176/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228170000 +0000" stop="20261228180000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Mark</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/27b76fba-9c93-4a6f-93cc-b02f3b86bfc6/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Ethiopian Opal Clearance with Alexandria &amp; Tony</title>
+    <desc lang="en">With striking colour play and an unlimited variation of colours, the opal is one of the world's most beautiful gemstones. Indulge yourself with our versatile opal collection</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/73df318a-545e-4085-bac2-923a7c24e9d6/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228190000 +0000" stop="20261228200000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Ethiopian Opal Clearance with Alexandria &amp; Tony</title>
+    <desc lang="en">With striking colour play and an unlimited variation of colours, the opal is one of the world's most beautiful gemstones. Indulge yourself with our versatile opal collection</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/23372575-ac2f-4005-b327-868af7b9a919/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228200000 +0000" stop="20261228210000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance ...</title>
+    <desc lang="en">...Clearance with Alexandria &amp; Tony. The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a5553b76-abee-42c2-9925-ee71de389537/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228210000 +0000" stop="20261228220000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Moissanite Clearance with Alexandria</title>
+    <desc lang="en">This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8eee64bd-52df-4f34-9f9c-4aaedbdb296c/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228220000 +0000" stop="20261228230000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Steve</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b0bfe38f-253f-4f15-a5f6-14def96e1f29/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261228230000 +0000" stop="20261229000000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Year End Clearance Clearance with Steve</title>
+    <desc lang="en">The ultimate year-end sale featuring huge savings, limited stock, and last opportunity deals you won't want to miss. To place your order anytime on Freephone 0800 298 4444.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/23129abb-9923-465e-abbe-f14e4a26f617/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261229000000 +0000" stop="20261229010000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
